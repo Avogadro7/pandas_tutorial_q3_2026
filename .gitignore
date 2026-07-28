@@ -1,0 +1,15 @@
+# Environments
+.venv/
+env/
+venv/
+.conda/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

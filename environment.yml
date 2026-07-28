@@ -1,0 +1,9 @@
+name: pandas-tutorial-q3-2026
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas>=2.2
+  - jupyterlab>=4.2
+  - notebook>=7.2
+  - nbformat>=5.10
