@@ -1,0 +1,253 @@
+order_id,order_date,customer_name,city,category,product,quantity,unit_price,discount,status,gross_total,net_total
+1343,2024-08-13,Elizabeth Kim,Daegu,Electronics,Keyboard,1,349.59,0.05,completed,349.59,332.11
+1178,2024-07-27,Daniel Jones,Seoul,Books,Biography,7,16.98,0.0,pending,118.86,118.86
+1090,2024-10-21,Minjun Park,Gwangju,Books,Comics,1,29.74,0.0,cancelled,29.74,29.74
+1317,2024-06-14,Minjun Johnson,Daegu,Home,Air Purifier,3,251.02,0.2,completed,753.06,602.45
+1103,2024-03-03,Yuna Smith,Daegu,Clothing,Jeans,8,130.03,0.0,cancelled,1040.24,1040.24
+1037,2024-05-25,Jennifer Park,Unknown,Home,Cookware Set,4,194.04,0.05,completed,776.16,737.35
+1221,2024-05-12,Unknown Customer,Incheon,Electronics,Monitor,1,1138.96,0.0,completed,1138.96,1138.96
+1127,2024-02-12,David Jung,Unknown,Books,Biography,5,57.54,0.1,cancelled,287.7,258.93
+1277,2024-05-06,Jiho Park,Seoul,Home,Air Purifier,3,36.53,0.15,pending,109.59,93.15
+1108,2024-09-12,Minjun Choi,Incheon,Home,Cookware Set,2,235.96,0.1,pending,471.92,424.73
+1158,2024-06-28,James Jones,Seoul,Electronics,Laptop,2,927.63,0.1,completed,1855.26,1669.73
+1001,2024-01-25,Jennifer Jung,Daegu,Home,Air Purifier,10,122.1,0.0,cancelled,1221.0,1221.0
+1183,2024-02-05,Unknown Customer,Gwangju,Home,Cookware Set,4,48.37,0.25,cancelled,193.48,145.11
+1208,2024-07-26,Daniel Choi,Incheon,Electronics,Headphones,3,1119.94,0.0,cancelled,3359.82,3359.82
+1020,2024-11-28,Sophia Kim,Incheon,Home,Lamp,6,93.38,0.0,cancelled,560.28,560.28
+1313,2024-03-12,Unknown Customer,Gwangju,Electronics,Laptop,8,1057.54,0.25,completed,8460.32,6345.24
+1246,2024-02-25,Minjun Brown,Gwangju,Electronics,Smartphone,8,1314.57,0.1,pending,10516.56,9464.9
+1249,2024-06-27,Elizabeth Lee,Seoul,Clothing,Sneakers,4,10.42,0.2,pending,41.68,33.34
+1068,2024-11-09,Jiho Davis,Gwangju,Electronics,Headphones,6,1035.42,0.15,cancelled,6212.52,5280.64
+1097,2024-06-18,Sophia Davis,Busan,Home,Air Purifier,1,261.85,0.0,completed,261.85,261.85
+1045,2024-12-18,David Smith,Incheon,Electronics,Smartphone,3,509.22,0.0,pending,1527.66,1527.66
+1093,2024-07-21,Unknown Customer,Busan,Clothing,Sneakers,2,68.82,0.25,cancelled,137.64,103.23
+1274,2024-10-06,Jiho Garcia,Incheon,Electronics,Keyboard,5,901.66,0.1,cancelled,4508.3,4057.47
+1204,2024-08-17,Emma Brown,Gwangju,Electronics,Headphones,5,163.2,0.05,completed,816.0,775.2
+1080,2024-11-27,David Smith,Gwangju,Books,Comics,9,6.44,0.2,completed,57.96,46.37
+1288,2024-07-19,David Williams,Busan,Clothing,Jacket,4,96.4,0.0,completed,385.6,385.6
+1139,2024-12-18,Lucas Miller,Seoul,Home,Blender,5,193.26,0.1,cancelled,966.3,869.67
+1364,2024-02-12,Yuna Davis,Incheon,Home,Lamp,1,40.17,0.1,completed,40.17,36.15
+1175,2024-05-20,Unknown Customer,Busan,Home,Blender,10,150.06,0.15,completed,1500.6,1275.51
+1251,2024-12-02,Hana Davis,Gwangju,Books,Comics,8,5.24,0.15,cancelled,41.92,35.63
+1233,2024-01-01,David Brown,Incheon,Electronics,Monitor,3,525.05,0.1,completed,1575.15,1417.64
+1026,2024-02-22,Noah Garcia,Gwangju,Electronics,Keyboard,4,597.19,0.05,cancelled,2388.76,2269.32
+1182,2024-03-21,Robert Johnson,Seoul,Electronics,Laptop,5,274.72,0.2,cancelled,1373.6,1098.88
+1331,2024-05-01,Patricia Jones,Seoul,Electronics,Laptop,10,1395.96,0.05,cancelled,13959.6,13261.62
+1172,2024-02-19,Linda Jones,Daegu,Books,Textbook,8,31.88,0.0,pending,255.04,255.04
+1382,2024-02-17,Yuna Garcia,Seoul,Clothing,Cap,2,12.27,0.0,completed,24.54,24.54
+1088,2024-10-21,Noah Garcia,Daegu,Home,Cookware Set,10,187.83,0.2,pending,1878.3,1502.64
+1384,2024-02-09,Mary Miller,Incheon,Electronics,Monitor,6,445.42,0.0,completed,2672.52,2672.52
+1050,2024-03-03,Jennifer Nguyen,Gwangju,Books,Novel,3,54.96,0.0,cancelled,164.88,164.88
+1304,2024-12-21,Hana Lee,Gwangju,Books,Cookbook,10,30.11,0.15,completed,301.1,255.94
+1165,2024-03-12,Daniel Johnson,Incheon,Home,Cookware Set,10,280.82,0.0,cancelled,2808.2,2808.2
+1061,2024-12-28,Yuna Williams,Seoul,Clothing,Jeans,2,154.47,0.0,cancelled,308.94,308.94
+1092,2024-12-28,Noah Davis,Incheon,Clothing,T-Shirt,7,63.99,0.0,cancelled,447.93,447.93
+1141,2024-12-19,Emma Park,Busan,Home,Vacuum,5,105.15,0.05,cancelled,525.75,499.46
+1231,2024-05-14,Minjun Garcia,Seoul,Home,Lamp,4,301.52,0.25,completed,1206.08,904.56
+1300,2024-02-03,Minjun Brown,Incheon,Home,Blender,10,235.08,0.0,pending,2350.8,2350.8
+1257,2024-07-09,David Williams,Busan,Electronics,Smartphone,2,615.62,0.15,completed,1231.24,1046.55
+1308,2024-12-20,Michael Garcia,Seoul,Home,Lamp,10,189.32,0.1,completed,1893.2,1703.88
+1085,2024-10-13,Hana Jones,Daegu,Books,Novel,6,36.67,0.2,pending,220.02,176.02
+1347,2024-08-18,James Park,Gwangju,Home,Vacuum,1,191.58,0.25,pending,191.58,143.68
+1371,2024-06-27,Robert Jones,Busan,Home,Cookware Set,7,339.68,0.1,completed,2377.76,2139.98
+1025,2024-10-14,Minjun Miller,Incheon,Electronics,Laptop,5,134.33,0.05,pending,671.65,638.07
+1268,2024-10-03,Minjun Kim,Busan,Clothing,Jacket,4,29.01,0.0,cancelled,116.04,116.04
+1396,2024-09-17,Yuna Nguyen,Gwangju,Home,Vacuum,10,154.33,0.0,completed,1543.3,1543.3
+1187,2024-05-03,John Lee,Seoul,Books,Textbook,9,38.88,0.05,completed,349.92,332.42
+1125,2024-06-06,Lucas Garcia,Busan,Home,Air Purifier,4,217.31,0.1,cancelled,869.24,782.32
+1252,2024-06-10,Robert Williams,Unknown,Books,Textbook,4,20.05,0.1,cancelled,80.2,72.18
+1197,2024-02-06,Yuna Garcia,Busan,Electronics,Smartphone,10,234.74,0.1,cancelled,2347.4,2112.66
+1118,2024-05-16,John Miller,Daegu,Home,Blender,8,207.02,0.0,completed,1656.16,1656.16
+1296,2024-10-22,Patricia Jung,Incheon,Clothing,Sneakers,10,34.92,0.0,cancelled,349.2,349.2
+1302,2024-01-25,Sophia Nguyen,Seoul,Home,Cookware Set,8,226.15,0.0,pending,1809.2,1809.2
+1236,2024-04-06,Jiho Smith,Incheon,Books,Cookbook,8,24.76,0.25,completed,198.08,148.56
+1353,2024-06-18,Michael Smith,Gwangju,Electronics,Smartphone,7,144.6,0.25,cancelled,1012.2,759.15
+1238,2024-11-21,Elizabeth Miller,Incheon,Electronics,Keyboard,3,371.8,0.0,completed,1115.4,1115.4
+1398,2024-12-15,Emma Garcia,Daegu,Home,Vacuum,2,359.61,0.0,completed,719.22,719.22
+1019,2024-10-26,Sophia Smith,Busan,Clothing,Jacket,9,143.67,0.2,completed,1293.03,1034.42
+1301,2024-07-06,James Williams,Incheon,Clothing,Sneakers,9,193.45,0.0,cancelled,1741.05,1741.05
+1148,2024-08-24,Daniel Kim,Busan,Books,Comics,6,19.15,0.0,pending,114.9,114.9
+1023,2024-07-26,Linda Jones,Busan,Books,Novel,6,48.03,0.2,cancelled,288.18,230.54
+1069,2024-02-05,Mary Jones,Daegu,Home,Vacuum,5,264.96,0.0,completed,1324.8,1324.8
+1149,2024-11-02,James Miller,Seoul,Home,Air Purifier,2,378.9,0.25,cancelled,757.8,568.35
+1260,2024-06-13,Patricia Miller,Gwangju,Home,Air Purifier,1,277.78,0.25,cancelled,277.78,208.33
+1241,2024-03-28,Elizabeth Garcia,Incheon,Home,Cookware Set,1,53.43,0.0,completed,53.43,53.43
+1110,2024-05-28,Jennifer Nguyen,Incheon,Electronics,Headphones,9,849.88,0.0,cancelled,7648.92,7648.92
+1003,2024-04-28,Jiho Jones,Seoul,Home,Vacuum,5,394.31,0.0,cancelled,1971.55,1971.55
+1157,2024-05-15,David Johnson,Daegu,Books,Cookbook,2,10.03,0.0,pending,20.06,20.06
+1087,2024-11-27,Linda Johnson,Gwangju,Electronics,Keyboard,6,578.56,0.0,completed,3471.36,3471.36
+1393,2024-06-18,Yuna Brown,Seoul,Clothing,T-Shirt,7,41.93,0.0,pending,293.51,293.51
+1102,2024-01-12,John Garcia,Seoul,Books,Textbook,6,18.95,0.25,cancelled,113.7,85.28
+1156,2024-11-19,Jiho Johnson,Busan,Books,Textbook,7,28.75,0.0,completed,201.25,201.25
+1166,2024-08-24,Yuna Garcia,Busan,Clothing,Sneakers,6,100.47,0.0,completed,602.82,602.82
+1226,2024-11-01,Robert Choi,Busan,Home,Blender,7,212.61,0.1,cancelled,1488.27,1339.44
+1387,2024-01-13,Daniel Johnson,Unknown,Books,Textbook,2,34.71,0.0,completed,69.42,69.42
+1136,2024-09-14,Emma Smith,Gwangju,Books,Novel,1,29.94,0.1,completed,29.94,26.95
+1262,2024-02-24,Robert Smith,Gwangju,Electronics,Smartphone,7,998.12,0.2,completed,6986.84,5589.47
+1314,2024-06-26,Michael Smith,Daegu,Electronics,Smartphone,9,1199.76,0.1,completed,10797.84,9718.06
+1048,2024-02-25,Michael Jones,Gwangju,Books,Biography,10,57.81,0.0,completed,578.1,578.1
+1377,2024-01-24,Noah Williams,Busan,Clothing,Jacket,5,172.99,0.0,cancelled,864.95,864.95
+1013,2024-11-04,Unknown Customer,Daegu,Clothing,Sneakers,1,137.94,0.0,pending,137.94,137.94
+1168,2024-12-26,John Park,Daegu,Books,Comics,4,16.32,0.25,completed,65.28,48.96
+1049,2024-04-10,Elizabeth Jung,Unknown,Electronics,Monitor,8,493.59,0.2,cancelled,3948.72,3158.98
+1021,2024-08-18,Hana Lee,Incheon,Electronics,Laptop,5,309.45,0.2,cancelled,1547.25,1237.8
+1240,2024-02-27,Daniel Williams,Incheon,Home,Cookware Set,1,273.58,0.15,cancelled,273.58,232.54
+1195,2024-02-02,Sophia Miller,Daegu,Home,Cookware Set,3,288.99,0.0,completed,866.97,866.97
+1042,2024-02-08,Hana Kim,Incheon,Clothing,Cap,9,190.13,0.2,pending,1711.17,1368.94
+1113,2024-09-10,John Jones,Busan,Clothing,Jeans,4,75.74,0.25,completed,302.96,227.22
+1339,2024-10-20,Noah Park,Seoul,Home,Blender,1,308.54,0.05,completed,308.54,293.11
+1192,2024-01-06,Sophia Smith,Gwangju,Clothing,T-Shirt,9,137.93,0.0,cancelled,1241.37,1241.37
+1311,2024-04-16,Elizabeth Martinez,Busan,Home,Vacuum,2,215.64,0.1,cancelled,431.28,388.15
+1330,2024-03-12,Yuna Park,Incheon,Home,Lamp,1,311.33,0.15,completed,311.33,264.63
+1038,2024-12-27,Linda Johnson,Daegu,Clothing,Cap,4,24.44,0.0,completed,97.76,97.76
+1114,2024-10-11,Emma Smith,Unknown,Home,Air Purifier,10,292.44,0.25,cancelled,2924.4,2193.3
+1170,2024-06-23,Sophia Miller,Incheon,Electronics,Smartphone,5,246.07,0.0,pending,1230.35,1230.35
+1291,2024-04-19,Jennifer Jung,Gwangju,Clothing,T-Shirt,8,69.64,0.05,cancelled,557.12,529.26
+1117,2024-02-02,Jiho Davis,Daegu,Clothing,Jeans,8,57.1,0.05,cancelled,456.8,433.96
+1162,2024-09-01,Yuna Jung,Gwangju,Clothing,T-Shirt,9,44.19,0.2,completed,397.71,318.17
+1129,2024-11-02,John Choi,Unknown,Books,Textbook,5,22.66,0.0,completed,113.3,113.3
+1352,2024-08-16,Jennifer Martinez,Unknown,Clothing,Jeans,9,148.55,0.0,pending,1336.95,1336.95
+1244,2024-08-04,Yuna Smith,Seoul,Clothing,Cap,3,101.79,0.1,cancelled,305.37,274.83
+1096,2024-04-12,Emma Kim,Unknown,Home,Air Purifier,8,363.03,0.2,completed,2904.24,2323.39
+1086,2024-07-17,Jiho Davis,Daegu,Clothing,T-Shirt,4,92.78,0.0,completed,371.12,371.12
+1144,2024-08-28,John Lee,Busan,Home,Cookware Set,6,263.98,0.05,completed,1583.88,1504.69
+1079,2024-04-05,Daniel Brown,Gwangju,Electronics,Headphones,2,900.64,0.2,cancelled,1801.28,1441.02
+1230,2024-11-12,Elizabeth Davis,Gwangju,Clothing,Jeans,8,182.24,0.15,cancelled,1457.92,1239.23
+1106,2024-12-14,Yuna Garcia,Incheon,Electronics,Laptop,5,713.2,0.0,completed,3566.0,3566.0
+1327,2024-12-13,Noah Park,Gwangju,Home,Lamp,3,34.45,0.1,completed,103.35,93.02
+1017,2024-02-14,Emma Park,Gwangju,Books,Novel,10,7.19,0.0,pending,71.9,71.9
+1140,2024-02-04,Mary Kim,Daegu,Electronics,Laptop,1,421.75,0.15,cancelled,421.75,358.49
+1000,2024-11-24,John Park,Incheon,Electronics,Laptop,3,1125.79,0.15,completed,3377.37,2870.76
+1269,2024-11-14,Seoyeon Williams,Seoul,Books,Cookbook,4,44.17,0.05,cancelled,176.68,167.85
+1055,2024-01-18,John Brown,Gwangju,Electronics,Laptop,3,521.27,0.1,completed,1563.81,1407.43
+1072,2024-01-26,Linda Williams,Busan,Books,Novel,10,58.41,0.0,cancelled,584.1,584.1
+1223,2024-02-10,Sophia Miller,Incheon,Books,Comics,9,48.53,0.2,cancelled,436.77,349.42
+1107,2024-03-28,Yuna Smith,Incheon,Electronics,Monitor,3,1432.96,0.15,completed,4298.88,3654.05
+1150,2024-11-16,James Lee,Seoul,Books,Biography,10,55.2,0.0,cancelled,552.0,552.0
+1200,2024-07-12,John Park,Unknown,Electronics,Laptop,4,265.62,0.2,pending,1062.48,849.98
+1290,2024-04-26,Hana Garcia,Seoul,Electronics,Headphones,4,1041.22,0.05,pending,4164.88,3956.64
+1007,2024-09-25,Minjun Johnson,Seoul,Clothing,Cap,2,139.52,0.05,cancelled,279.04,265.09
+1281,2024-03-09,Linda Martinez,Gwangju,Books,Biography,10,10.37,0.1,completed,103.7,93.33
+1224,2024-05-12,Yuna Lee,Seoul,Electronics,Smartphone,6,1080.58,0.25,pending,6483.48,4862.61
+1078,2024-09-02,Lucas Lee,Seoul,Electronics,Monitor,6,1232.71,0.15,pending,7396.26,6286.82
+1095,2024-03-24,Unknown Customer,Busan,Home,Blender,10,326.48,0.1,pending,3264.8,2938.32
+1258,2024-05-16,Emma Lee,Unknown,Electronics,Smartphone,2,1277.26,0.0,completed,2554.52,2554.52
+1360,2024-08-22,David Williams,Busan,Home,Lamp,5,219.93,0.0,completed,1099.65,1099.65
+1010,2024-12-23,Elizabeth Miller,Gwangju,Clothing,Cap,4,186.49,0.0,cancelled,745.96,745.96
+1237,2024-10-02,Mary Choi,Seoul,Electronics,Headphones,5,1175.17,0.15,pending,5875.85,4994.47
+1028,2024-12-06,John Jones,Unknown,Clothing,Sneakers,4,107.12,0.2,cancelled,428.48,342.78
+1104,2024-01-28,Minjun Jones,Daegu,Books,Comics,4,20.74,0.2,pending,82.96,66.37
+1256,2024-11-23,Seoyeon Nguyen,Incheon,Electronics,Laptop,8,1258.58,0.2,completed,10068.64,8054.91
+1235,2024-02-13,Emma Jones,Busan,Electronics,Laptop,6,523.17,0.0,cancelled,3139.02,3139.02
+1094,2024-03-05,Elizabeth Davis,Busan,Clothing,Jeans,8,46.48,0.0,pending,371.84,371.84
+1361,2024-12-26,Emma Brown,Incheon,Home,Air Purifier,5,69.5,0.05,completed,347.5,330.12
+1040,2024-09-25,Yuna Miller,Busan,Home,Cookware Set,5,252.13,0.1,completed,1260.65,1134.58
+1008,2024-09-20,Robert Garcia,Seoul,Home,Air Purifier,5,339.04,0.0,completed,1695.2,1695.2
+1054,2024-08-21,Mary Brown,Seoul,Books,Textbook,6,39.24,0.1,pending,235.44,211.9
+1315,2024-03-18,Minjun Jung,Gwangju,Books,Textbook,8,15.44,0.05,cancelled,123.52,117.34
+1267,2024-09-15,Lucas Johnson,Busan,Home,Vacuum,10,343.12,0.2,pending,3431.2,2744.96
+1220,2024-07-09,Daniel Park,Seoul,Electronics,Keyboard,9,1329.79,0.1,pending,11968.11,10771.3
+1131,2024-12-15,David Jung,Daegu,Home,Air Purifier,2,142.31,0.0,cancelled,284.62,284.62
+1247,2024-08-15,Patricia Kim,Seoul,Books,Cookbook,10,29.65,0.05,completed,296.5,281.68
+1033,2024-01-28,Emma Miller,Daegu,Electronics,Smartphone,10,1423.41,0.25,pending,14234.1,10675.58
+1248,2024-11-22,Minjun Garcia,Gwangju,Electronics,Keyboard,9,878.51,0.1,pending,7906.59,7115.93
+1065,2024-04-20,Seoyeon Brown,Daegu,Electronics,Keyboard,5,1181.55,0.25,completed,5907.75,4430.81
+1083,2024-11-10,Linda Miller,Seoul,Clothing,Sneakers,10,102.46,0.0,cancelled,1024.6,1024.6
+1213,2024-04-14,Lucas Jung,Daegu,Home,Air Purifier,2,142.47,0.2,completed,284.94,227.95
+1225,2024-05-24,John Jones,Unknown,Home,Cookware Set,6,77.95,0.25,cancelled,467.7,350.78
+1318,2024-07-22,Sophia Park,Daegu,Home,Vacuum,1,234.84,0.0,completed,234.84,234.84
+1265,2024-09-10,Robert Jones,Gwangju,Books,Cookbook,7,48.82,0.2,completed,341.74,273.39
+1189,2024-03-24,David Jung,Incheon,Home,Cookware Set,5,79.28,0.0,completed,396.4,396.4
+1356,2024-07-21,Jennifer Park,Busan,Clothing,T-Shirt,1,74.44,0.15,cancelled,74.44,63.27
+1334,2024-04-17,Lucas Martinez,Daegu,Electronics,Headphones,9,204.99,0.0,pending,1844.91,1844.91
+1066,2024-05-11,Unknown Customer,Seoul,Clothing,Sneakers,3,27.13,0.2,completed,81.39,65.11
+1280,2024-11-21,Sophia Miller,Busan,Electronics,Monitor,9,1255.08,0.1,pending,11295.72,10166.15
+1383,2024-02-03,Noah Williams,Busan,Electronics,Keyboard,2,1085.47,0.25,pending,2170.94,1628.2
+1350,2024-07-27,John Jones,Incheon,Electronics,Laptop,7,1244.78,0.15,pending,8713.46,7406.44
+1210,2024-02-27,Minjun Kim,Busan,Clothing,T-Shirt,6,41.9,0.2,cancelled,251.4,201.12
+1392,2024-04-14,Jiho Garcia,Seoul,Electronics,Laptop,10,393.21,0.0,completed,3932.1,3932.1
+1103,2024-03-03,Yuna Smith,Daegu,Clothing,Jeans,4,130.03,0.0,cancelled,520.12,520.12
+1212,2024-03-13,John Lee,Seoul,Electronics,Headphones,1,185.36,0.0,pending,185.36,185.36
+1098,2024-07-02,Sophia Garcia,Busan,Books,Novel,6,56.18,0.1,completed,337.08,303.37
+1391,2024-10-02,Robert Smith,Busan,Electronics,Laptop,1,749.13,0.0,completed,749.13,749.13
+1053,2024-09-02,John Garcia,Daegu,Clothing,Sneakers,7,164.58,0.1,completed,1152.06,1036.85
+1126,2024-08-11,Seoyeon Lee,Incheon,Clothing,Jeans,4,141.15,0.0,pending,564.6,564.6
+1355,2024-07-24,Sophia Jones,Gwangju,Home,Cookware Set,8,316.84,0.0,cancelled,2534.72,2534.72
+1071,2024-02-22,Lucas Martinez,Busan,Electronics,Headphones,4,1294.74,0.05,completed,5178.96,4920.01
+1305,2024-01-17,Robert Garcia,Incheon,Books,Biography,3,21.7,0.0,pending,65.1,65.1
+1179,2024-03-15,James Miller,Seoul,Clothing,T-Shirt,8,13.09,0.1,cancelled,104.72,94.25
+1119,2024-01-28,Hana Williams,Gwangju,Clothing,Sneakers,8,64.29,0.0,completed,514.32,514.32
+1120,2024-09-09,Noah Choi,Gwangju,Home,Lamp,7,209.14,0.0,cancelled,1463.98,1463.98
+1232,2024-07-02,Robert Williams,Gwangju,Books,Cookbook,7,34.14,0.25,completed,238.98,179.24
+1293,2024-08-06,Sophia Jones,Incheon,Clothing,Cap,10,175.07,0.25,pending,1750.7,1313.02
+1024,2024-11-07,Unknown Customer,Incheon,Home,Cookware Set,4,100.83,0.1,cancelled,403.32,362.99
+1063,2024-08-10,Lucas Williams,Incheon,Home,Cookware Set,1,361.08,0.2,pending,361.08,288.86
+1321,2024-07-04,Unknown Customer,Gwangju,Books,Novel,8,43.64,0.0,cancelled,349.12,349.12
+1043,2024-05-22,Seoyeon Kim,Seoul,Books,Novel,3,43.05,0.15,pending,129.15,109.78
+1056,2024-08-08,Lucas Williams,Unknown,Books,Biography,7,50.91,0.1,pending,356.37,320.73
+1258,2024-05-16,Emma Lee,Unknown,Electronics,Smartphone,10,1277.26,0.0,completed,12772.6,12772.6
+1216,2024-05-19,Robert Nguyen,Seoul,Home,Cookware Set,8,116.41,0.0,pending,931.28,931.28
+1374,2024-12-17,David Kim,Seoul,Books,Biography,2,12.81,0.25,completed,25.62,19.22
+1123,2024-12-28,James Park,Seoul,Clothing,Jacket,10,68.46,0.2,pending,684.6,547.68
+1132,2024-07-22,Jennifer Williams,Daegu,Home,Air Purifier,9,141.25,0.0,pending,1271.25,1271.25
+1303,2024-03-17,Jennifer Smith,Busan,Clothing,Jeans,8,129.03,0.0,cancelled,1032.24,1032.24
+1336,2024-09-22,Linda Miller,Daegu,Home,Lamp,2,296.01,0.15,cancelled,592.02,503.22
+1014,2024-02-15,Lucas Johnson,Busan,Home,Cookware Set,4,351.68,0.25,pending,1406.72,1055.04
+1081,2024-09-07,Hana Kim,Busan,Books,Novel,1,10.05,0.1,completed,10.05,9.05
+1174,2024-02-25,Linda Brown,Daegu,Clothing,T-Shirt,2,93.42,0.25,completed,186.84,140.13
+1337,2024-11-26,Robert Jones,Busan,Books,Comics,3,36.96,0.0,completed,110.88,110.88
+1159,2024-02-06,David Miller,Busan,Books,Cookbook,5,32.12,0.1,pending,160.6,144.54
+1282,2024-06-14,Patricia Williams,Seoul,Electronics,Keyboard,4,1056.63,0.05,cancelled,4226.52,4015.19
+1261,2024-02-04,Lucas Lee,Seoul,Books,Textbook,4,22.62,0.0,pending,90.48,90.48
+1047,2024-02-18,Hana Park,Gwangju,Home,Blender,2,397.66,0.0,cancelled,795.32,795.32
+1109,2024-05-23,Michael Johnson,Incheon,Electronics,Headphones,4,1494.84,0.1,pending,5979.36,5381.42
+1145,2024-04-28,Elizabeth Martinez,Gwangju,Electronics,Smartphone,9,388.16,0.05,cancelled,3493.44,3318.77
+1064,2024-02-08,Emma Garcia,Incheon,Clothing,Sneakers,7,172.13,0.1,completed,1204.91,1084.42
+1199,2024-07-28,Lucas Jung,Incheon,Electronics,Headphones,3,124.14,0.1,completed,372.42,335.18
+1171,2024-08-20,Seoyeon Smith,Busan,Home,Air Purifier,3,87.03,0.0,pending,261.09,261.09
+1275,2024-01-17,Yuna Williams,Incheon,Books,Biography,8,53.79,0.0,cancelled,430.32,430.32
+1381,2024-10-13,Linda Jung,Incheon,Clothing,Jacket,2,58.52,0.1,completed,117.04,105.34
+1101,2024-01-20,Linda Park,Gwangju,Electronics,Keyboard,3,493.61,0.05,completed,1480.83,1406.79
+1332,2024-12-05,James Miller,Gwangju,Home,Air Purifier,9,200.97,0.2,cancelled,1808.73,1446.98
+1363,2024-05-22,Yuna Kim,Gwangju,Electronics,Monitor,8,218.11,0.2,pending,1744.88,1395.9
+1395,2024-10-06,Daniel Park,Busan,Books,Textbook,10,43.04,0.2,cancelled,430.4,344.32
+1333,2024-11-09,Seoyeon Davis,Daegu,Clothing,T-Shirt,1,22.65,0.2,pending,22.65,18.12
+1278,2024-10-27,Jennifer Park,Busan,Books,Cookbook,10,12.85,0.25,completed,128.5,96.38
+1329,2024-02-09,Hana Garcia,Busan,Books,Comics,9,18.54,0.25,cancelled,166.86,125.15
+1228,2024-11-11,David Jones,Seoul,Clothing,Jacket,6,197.79,0.25,cancelled,1186.74,890.06
+1206,2024-04-20,James Lee,Incheon,Books,Comics,1,9.96,0.0,cancelled,9.96,9.96
+1312,2024-04-21,Minjun Smith,Seoul,Home,Lamp,4,389.71,0.0,cancelled,1558.84,1558.84
+1270,2024-05-28,Robert Martinez,Seoul,Books,Comics,10,9.51,0.25,completed,95.1,71.32
+1143,2024-08-08,Linda Jones,Busan,Books,Textbook,3,46.49,0.25,pending,139.47,104.6
+1004,2024-07-09,Lucas Brown,Busan,Electronics,Keyboard,4,312.03,0.2,pending,1248.12,998.5
+1155,2024-06-02,Hana Brown,Busan,Clothing,Sneakers,2,105.15,0.0,cancelled,210.3,210.3
+1283,2024-06-18,Daniel Jones,Daegu,Books,Cookbook,9,31.54,0.0,completed,283.86,283.86
+1358,2024-09-10,Minjun Williams,Busan,Books,Comics,8,45.28,0.0,pending,362.24,362.24
+1348,2024-09-09,Lucas Davis,Seoul,Books,Textbook,1,18.46,0.15,cancelled,18.46,15.69
+1174,2024-02-25,Linda Brown,Daegu,Clothing,T-Shirt,3,93.42,0.25,completed,280.26,210.2
+1151,2024-02-17,Linda Brown,Daegu,Electronics,Keyboard,3,231.96,0.0,completed,695.88,695.88
+1266,2024-12-24,Michael Miller,Gwangju,Books,Comics,5,16.55,0.05,cancelled,82.75,78.61
+1380,2024-08-13,Minjun Lee,Busan,Books,Biography,7,5.65,0.2,pending,39.55,31.64
+1323,2024-05-01,Linda Brown,Unknown,Electronics,Laptop,9,271.82,0.05,completed,2446.38,2324.06
+1294,2024-02-23,Yuna Garcia,Incheon,Electronics,Keyboard,3,729.22,0.15,completed,2187.66,1859.51
+1328,2024-05-03,Sophia Miller,Seoul,Home,Lamp,1,226.04,0.1,pending,226.04,203.44
+1018,2024-10-19,John Lee,Daegu,Home,Lamp,2,18.59,0.0,cancelled,37.18,37.18
+1222,2024-06-09,Hana Park,Incheon,Home,Blender,8,313.0,0.0,pending,2504.0,2504.0
+1084,2024-07-06,Jiho Lee,Incheon,Home,Lamp,1,206.49,0.0,completed,206.49,206.49
+1205,2024-10-11,Seoyeon Martinez,Daegu,Home,Air Purifier,3,82.8,0.25,cancelled,248.4,186.3
+1043,2024-05-22,Seoyeon Kim,Seoul,Books,Novel,7,43.05,0.15,pending,301.35,256.15
+1074,2024-09-04,Unknown Customer,Busan,Clothing,T-Shirt,3,150.93,0.0,completed,452.79,452.79
+1185,2024-02-08,Noah Johnson,Seoul,Books,Biography,4,32.22,0.0,pending,128.88,128.88
+1234,2024-08-13,Mary Lee,Daegu,Home,Air Purifier,7,180.17,0.0,cancelled,1261.19,1261.19
+1209,2024-10-02,Noah Garcia,Seoul,Home,Blender,10,165.77,0.0,completed,1657.7,1657.7
+1116,2024-03-11,Minjun Jung,Daegu,Home,Cookware Set,4,145.97,0.25,completed,583.88,437.91
+1271,2024-09-16,Robert Garcia,Busan,Books,Comics,9,19.33,0.2,completed,173.97,139.18
+1077,2024-12-04,Hana Garcia,Busan,Books,Textbook,8,26.93,0.05,completed,215.44,204.67
+1125,2024-06-06,Lucas Garcia,Busan,Home,Air Purifier,8,217.31,0.1,cancelled,1738.48,1564.63
+1340,2024-06-06,Unknown Customer,Gwangju,Books,Cookbook,8,44.16,0.25,completed,353.28,264.96
+1322,2024-06-20,Unknown Customer,Daegu,Clothing,Jacket,7,166.97,0.0,pending,1168.79,1168.79
+1184,2024-05-25,James Davis,Unknown,Clothing,T-Shirt,10,147.02,0.2,cancelled,1470.2,1176.16
+1212,2024-03-13,John Lee,Seoul,Electronics,Headphones,2,185.36,0.0,pending,370.72,370.72
+1386,2024-01-02,Jiho Jones,Seoul,Clothing,Sneakers,3,134.04,0.2,pending,402.12,321.7
+1366,2024-07-19,Unknown Customer,Busan,Electronics,Headphones,10,692.23,0.0,pending,6922.3,6922.3
+1190,2024-08-28,Jennifer Garcia,Seoul,Clothing,Cap,9,78.42,0.0,cancelled,705.78,705.78

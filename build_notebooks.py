@@ -10,31 +10,7 @@ participant build replaces the solution body with a "# Write your solution
 here" stub while the instructor build keeps it.
 """
 
-import os
-import nbformat as nbf
-
-NB_DIR = os.path.join(os.path.dirname(__file__), "notebooks")
-
-# Sentinel used to mark where a participant stub should go inside an exercise.
-STUB = "# ---8<--- write your solution below\n"
-
-
-def md(text):
-    return {"type": "md", "source": text.strip("\n")}
-
-
-def code(source):
-    return {"type": "code", "source": source.strip("\n"), "solution": False}
-
-
-def exercise(prompt_stub, solution):
-    """A participant exercise: `prompt_stub` shows in both notebooks,
-    `solution` only shows in the instructor build."""
-    return {
-        "type": "code",
-        "source": prompt_stub.strip("\n"),
-        "solution": solution.strip("\n"),
-    }
+from nb_helpers import STUB, build_pair, code, exercise, md
 
 
 # ---------------------------------------------------------------------------
@@ -500,42 +476,5 @@ that precedes them. Clean first, then analyse.
 # Build
 # ---------------------------------------------------------------------------
 
-def build(instructor: bool):
-    nb = nbf.v4.new_notebook()
-    cells = []
-    for c in CELLS:
-        if c["type"] == "md":
-            cells.append(nbf.v4.new_markdown_cell(c["source"]))
-        else:
-            is_exercise = bool(c.get("solution"))
-            if is_exercise and instructor:
-                src = c["solution"]
-            elif is_exercise:
-                src = c["source"]
-            else:
-                src = c["source"]
-            cells.append(nbf.v4.new_code_cell(src))
-    nb["cells"] = cells
-    nb["metadata"] = {
-        "kernelspec": {
-            "display_name": "Python 3",
-            "language": "python",
-            "name": "python3",
-        },
-        "language_info": {"name": "python"},
-    }
-    name = "session1_instructor" if instructor else "session1_participant"
-    path = os.path.join(NB_DIR, f"{name}.ipynb")
-    with open(path, "w") as f:
-        nbf.write(nb, f)
-    print(f"Wrote {path} ({len(cells)} cells)")
-
-
-def main():
-    os.makedirs(NB_DIR, exist_ok=True)
-    build(instructor=False)
-    build(instructor=True)
-
-
 if __name__ == "__main__":
-    main()
+    build_pair(CELLS, "session1")

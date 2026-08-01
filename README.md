@@ -1,8 +1,8 @@
 # Pandas Tutorial — Q3 2026
 
-Hands-on teaching materials for a **1-hour guided lab** on practical Pandas.
-The session takes a messy sales dataset from raw export to analysis-ready and
-answers a few business questions along the way.
+Hands-on teaching materials for a series of **1-hour guided labs** on practical
+Pandas. Session 1 takes a messy sales dataset from raw export to analysis-ready;
+Session 2 uses the cleaned result for precise selection and group-level analysis.
 
 Audience: participants who already know basic Python and Pandas, so the pace is
 brisk and problem-focused.
@@ -15,17 +15,37 @@ problem → review together.** Roughly half the hour is participants coding.
 Topics: inspection · selection & filtering · cleaning text · missing values &
 duplicates · data types & invalid values · derived columns · `groupby`.
 
+## Session 2 — Selection & Group-Level Analysis
+
+Continues with the cleaned orders from Session 1, so participants already know
+what one row represents.
+
+Topics: `.loc[]` · `.iloc[]` · labels vs positions · `groupby()` on one and
+several columns · named aggregation with `.agg()` · `.transform()`.
+
+The idea the session is built around:
+
+> `loc` and `iloc` help us **choose** data. `groupby` helps us **summarise**
+> groups. `transform` brings group-level information **back to every original
+> row**.
+
 ## Repository layout
 
 ```
 pandas_tutorial_q3_2026/
 ├── data/
-│   └── messy_sales.csv            # generated dataset (~420 rows)
+│   ├── messy_sales.csv            # generated dataset (~420 rows), session 1
+│   └── cleaned_orders.csv         # session 1's output (252 rows), session 2
 ├── notebooks/
 │   ├── session1_participant.ipynb # hand this out — exercises are blank
-│   └── session1_instructor.ipynb  # solutions filled in, with outputs
+│   ├── session1_instructor.ipynb  # solutions filled in, with outputs
+│   ├── session2_participant.ipynb
+│   └── session2_instructor.ipynb
 ├── generate_dataset.py            # regenerates data/messy_sales.csv (seeded)
-├── build_notebooks.py             # regenerates both notebooks from one source
+├── make_cleaned_dataset.py        # replays session 1 -> data/cleaned_orders.csv
+├── build_notebooks.py             # regenerates the session 1 notebooks
+├── build_session2.py              # regenerates the session 2 notebooks
+├── nb_helpers.py                  # shared notebook-building helpers
 ├── requirements.txt               # pip dependencies
 ├── environment.yml                # conda dependencies
 └── README.md
@@ -56,13 +76,13 @@ conda activate pandas-tutorial-q3-2026
 jupyter lab            # or: jupyter notebook
 ```
 
-Then open `notebooks/session1_participant.ipynb`. The notebook loads the data
-with a relative path (`../data/messy_sales.csv`), so **run Jupyter from the
+Then open the participant notebook for the session you're running. Notebooks
+load their data with a relative path (`../data/...`), so **run Jupyter from the
 project root** (or keep the folder structure intact).
 
-- **Participants** work in `session1_participant.ipynb` — demonstration cells
+- **Participants** work in `sessionN_participant.ipynb` — demonstration cells
   are complete; exercise cells contain a stub for you to fill in.
-- **Instructors** use `session1_instructor.ipynb` for the worked solutions.
+- **Instructors** use `sessionN_instructor.ipynb` for the worked solutions.
 
 ## About the dataset
 
@@ -72,6 +92,12 @@ duplicate rows and duplicate `order_id`s, inconsistent city and status spellings
 (`Seoul`/`seoul`/`SEOUL`), dates stored as text in mixed formats, prices with
 `$`/commas/junk, and zero or negative quantities.
 
+`data/cleaned_orders.csv` is what Session 1 produces: text normalised, missing
+values filled, exact duplicates removed, dates and prices converted, and
+`gross_total` / `net_total` derived. Session 1 only *flags* rows with unusable
+dates, prices or quantities; `make_cleaned_dataset.py` drops them, since Session
+2 averages and divides `net_total`. That leaves **252 of the original 420 rows**.
+
 ## Regenerating materials
 
 Both the dataset and the notebooks are generated from scripts, so they're easy
@@ -79,14 +105,19 @@ to tweak and keep consistent. The dataset uses a fixed random seed, so
 regenerating it is reproducible.
 
 ```bash
-python generate_dataset.py     # rewrites data/messy_sales.csv
-python build_notebooks.py      # rewrites both notebooks (without outputs)
+python generate_dataset.py      # rewrites data/messy_sales.csv
+python make_cleaned_dataset.py  # rewrites data/cleaned_orders.csv
+python build_notebooks.py       # rewrites the session 1 notebooks
+python build_session2.py        # rewrites the session 2 notebooks
 ```
 
-> Note: `build_notebooks.py` writes notebooks **without** executed outputs. To
-> ship the instructor notebook with outputs, execute it afterwards:
+Run them in that order — each step consumes the previous step's output.
+
+> Note: the build scripts write notebooks **without** executed outputs, and
+> overwrite any outputs already saved in them. To ship an instructor notebook
+> with outputs, execute it afterwards:
 >
 > ```bash
 > cd notebooks
-> jupyter nbconvert --to notebook --execute --inplace session1_instructor.ipynb
+> jupyter nbconvert --to notebook --execute --inplace session2_instructor.ipynb
 > ```
