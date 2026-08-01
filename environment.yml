@@ -7,3 +7,4 @@ dependencies:
   - jupyterlab>=4.2
   - notebook>=7.2
   - nbformat>=5.10
+  - ipykernel>=6.30
