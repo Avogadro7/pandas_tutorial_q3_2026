@@ -1,0 +1,301 @@
+delivery_id,order_date,customer_name,city,restaurant,cuisine,items,order_value,delivery_fee,tip,rating,payment_method,status
+50001,2026-11-01,Javohir Karimov,toshkent,Crispy Corner,FAST FOOD,6,223000,15000,5000,3,cash,DELIVERED
+50002,2026-11-11,Rustam Ergasheva,Namangan,Pasta Piazza,italian,4,263000,14000,2000,4,CASH,DELIVERED
+50003,2026-11-03,Malika Khodjaev,NAMANGAN,Lavash Lab,FAST FOOD,3,124000,,10000,,CASH,refunded
+50004,2026-11-26,Zarina Saidova,Buxoro,Plov Markazi,UZBEK,5,173000,13000,9000,,click,canceled
+50005,2026-10-31,Sardor Saidova,,Plov Markazi,uzbek,3,158000,17000,,3,Payme,Delivered
+50006,2026-11-07,zarina ergasheva, Bukhara,Doner Point, Turkish,1,39000,12000,13000,,payme,Refund
+50007,2026-10-05,Timur Khodjaev,SAMARKAND ,Anatolia Grill, Turkish,2,100000,6000,7000,1,card ,delivered
+50008,2026-10-03,Bekzod Saidova,Tashkent,Lavash Lab,fast food,3,97000,8000,3000,5,Payme,delivered
+50009,2026-10-30,Malika Abdullaev,TASHKENT,Burger Bazaar,Fast Food,2,49000,11000,7000,4,Cash,Delivred
+50010,2026-11-05,Otabek Rakhimova,bukhara,Crispy Corner,fast food,7,215000,15000,9000,,card ,Cancelled
+50011,2026-10-04,Shahnoza Nazarova,Samarkand,Plov Markazi,Uzbek ,7,278000,,4000,2,payme,Cancelled
+50012,2026-11-17,, Bukhara,Anatolia Grill,Turkish,2,99000,14000,,5,PAYME,Delivered
+50013,2026-11-08,,Namangan,Lagman Lane,Uzbek ,1,41000,13000,2000,4,cash,delivered
+50014,2026-11-07,Timur Khodjaev,toshkent,Plov Markazi,uzbek,2,88000,,2000,5,click,Delivered
+50015,2026-11-25,ulugbek aliev,Andijon,Seoul Bowl,korean,4,269000,8000,10000,2, Click,canceled
+50016,2026-11-27,Rustam Abdullaev,NAMANGAN,Seoul Bowl,Korean,3,184000,5000,13000,5,Payme,Delivred
+50017,2026-11-04,Zarina Ismoilov,Toshkent,Plov Markazi,UZBEK,1,34000,,7000,5,card ,delivered
+50018,2026-10-07,Malika Nazarova, Tashkent ,Pasta Piazza,ITALIAN ,5,355000,18000,13000,4,cash, delivered
+50019,2026-10-21,Gulnora Mirzaeva,TASHKENT,Somsa House,uzbek,5,188000,17000,13000,1,Click,refunded
+50020,2026-11-25,Malika Aliev,namangan,Kimchi Kitchen,KOREAN,2,107000,,,5,payme,DELIVERED
+50021,2026-10-12,Zarina Saidova,Tashkent,Anatolia Grill,turkish,3,123000,5000,,5,Card,delivered
+50022,2026-11-04,Nilufar Mirzaeva,NAMANGAN,Lavash Lab,fast food,1,37000,15000,4000,,Payme,Delivered
+50023,2026-10-03,Shahnoza Aliev,toshkent,Burger Bazaar, Fast food,8,281000,,,5,Card, delivered
+50024,2026-11-01,Otabek Abdullaev,Buxoro,Doner Point,Turkish,3,163000,9000,4000,,click,delivered
+50025,2026-10-21,sardor mirzaeva,toshkent,Burger Bazaar,FAST FOOD,5,176000,10000,9000,3,card,delivered
+50026,2026-10-10,Sevara Rakhimova,toshkent,Pizza Navo,ITALIAN ,3,176000,10000,14000,4,card ,Delivered
+50027,2026-11-25,Zarina Yusupova,Samarqand,Somsa House,uzbek,2,66000,16000,8000,3,payme,Delivred
+50028,2026-10-11,Sevara Tursunov,Andijon,Crispy Corner, Fast food,4,118000,6000,8000,5,Card,Delivred
+50029,2026-11-05,Akmal Abdullaev,SAMARKAND ,Pizza Navo,Italian,8,555000,9000,11000,1, Click,canceled
+50030,2026-10-02,Jasur Ergasheva,SAMARKAND ,Crispy Corner,fast food,3,85000,,,5,click,Delivred
+50031,2026-10-29,Bekzod Ismoilov,Buxoro,Lavash Lab,FAST FOOD,2,67000,,8000,4,payme,Delivred
+50032,2026-10-07,Nilufar Abdullaev,andijan,Burger Bazaar,fast food,7,177000,15000,,2,card , delivered
+50033,2026-10-13,Aziz Aliev,Tashkent,Lavash Lab,fast food,7,286000,13000,,5,PAYME, delivered
+50034,2026-10-03,Sevara Yusupova, Bukhara,Lagman Lane,uzbek,2,64000,5000,3000,,payme,Cancelled
+50035,2026-10-08,Timur Abdullaev,Tashkent,Lagman Lane,UZBEK,5,205000,7000,3000,5,Card,Delivered
+50036,2026-10-22,Nilufar Ergasheva,toshkent,Plov Markazi,UZBEK,2,95000,,,5,Card,Delivred
+50037,2026-10-08,Javohir Mirzaeva,andijan,Somsa House,Uzbek ,2,82000,6000,,4,card,DELIVERED
+50038,2026-11-18,Sardor Ergasheva,NAMANGAN,Somsa House,Uzbek ,2,92000,18000,,5,card ,DELIVERED
+50039,2026-10-13,Dilnoza Ergasheva,Tashkent,Pasta Piazza,italian,1,87000,9000,,5,Payme, delivered
+50040,2026-11-09,AZIZ RAKHIMOVA,Andijan,Pizza Navo,italian,5,359000,17000,,5,PAYME,delivered
+50041,2026-11-10,Jasur Nazarova, Tashkent ,Burger Bazaar,fast food,2,58000,12000,,,CASH,refunded
+50042,2026-11-24,Aziz Khodjaev,Tashkent,Somsa House,UZBEK,1,39000,17000,9000,,card ,Delivered
+50043,2026-10-07,Madina Rakhimova,andijan,Lavash Lab,Fast Food,2,60000,,13000,5,CASH, delivered
+50044,2026-11-03,Otabek Yusupova,toshkent,Lavash Lab,FAST FOOD,2,74000,,10000,4,payme,DELIVERED
+50045,2026-11-10,Shahnoza Ismoilov, Tashkent ,Kimchi Kitchen,Korean,3,206000,7000,10000,5,card,Delivred
+50046,2026-11-25,Rustam Aliev,NAMANGAN,Doner Point,Turkish,2,92000,14000,,,Cash,cancelled
+50047,2026-11-03,Jasur Rakhimova,Tashkent,Lavash Lab, Fast food,1,35000,,4000,1,Click,cancelled
+50048,2026-11-20,Nilufar Ergasheva,Samarkand,Anatolia Grill,turkish,2,91000,11000,,5,payme,delivered
+50049,2026-10-10,,Namangan,Lagman Lane,Uzbek,3,121000,,,,card,cancelled
+50050,2026-10-11,Bekzod Yusupova,TASHKENT,Lagman Lane,uzbek,5,200000,7000,11000,5,CASH,DELIVERED
+50051,2026-10-18,Madina Rakhimova,namangan,Doner Point,Turkish,5,194000,11000,14000,,payme,Delivred
+50052,2026-10-02,Sevara Mirzaeva,Tashkent,Lagman Lane,Uzbek ,1,34000,13000,5000,5,CASH,Delivred
+50053,2026-11-03,,Bukhara,Plov Markazi,Uzbek ,2,95000,9000,,5,payme,Delivered
+50054,2026-10-14,zarina nazarova,bukhara,Kimchi Kitchen,Korean,2,111000,9000,,2,cash,Delivred
+50055,2026-10-24,TIMUR MIRZAEVA,toshkent,Doner Point,Turkish,1,41000,16000,12000,5,card ,DELIVERED
+50056,2026-11-14,Rustam Abdullaev,toshkent,Lavash Lab,FAST FOOD,7,262000,,13000,4,Card,Delivered
+50057,2026-10-18,  Otabek Ismoilov ,Samarqand,Somsa House,Uzbek,7,268000,11000,11000,,PAYME,Refund
+50058,2026-11-07,Gulnora Karimov,Tashkent,Lagman Lane,Uzbek ,4,157000,17000,3000,5,cash, delivered
+50059,2026-10-02,aziz aliev,bukhara,Somsa House,Uzbek ,5,171000,8000,3000,,Click,DELIVERED
+50060,2026-10-27,Zarina Karimov,andijan,Lagman Lane,uzbek,1,55000,11000,,5,Cash, delivered
+50061,2026-11-01,Ulugbek Ergasheva,namangan,Lagman Lane,Uzbek ,2,56000,,,,card,Canceled
+50062,2026-10-07,JAVOHIR YUSUPOVA,toshkent,Crispy Corner,fast food,2,85000,10000,,5,click,DELIVERED
+50063,2026-10-12,Sardor Karimov,tashkent,Pasta Piazza,ITALIAN ,5,369000,5000,,,Click,Refund
+50064,2026-10-08,  Javohir Abdullaev ,Namangan,Seoul Bowl,korean,1,90000,12000,11000,4,Click,Delivred
+50065,2026-11-24,  Javohir Karimov ,bukhara,Pasta Piazza,ITALIAN ,8,650000,13000,,5,card,delivered
+50066,2026-11-15,Zarina Rakhimova,Tashkent,Somsa House,uzbek,6,224000,,5000,,Click,DELIVERED
+50067,2026-10-12,Jasur Aliev,tashkent,Burger Bazaar,fast food,8,195000,,,4,click,Delivered
+50068,2026-11-30,,Samarkand,Anatolia Grill,Turkish,8,342000,8000,9000,4,card,Delivred
+50069,2026-10-18,,Samarqand,Lavash Lab, Fast food,1,31000,,11000,5,Payme,delivered
+50070,2026-11-30,Akmal Saidova,bukhara,Crispy Corner,Fast Food,2,57000,11000,3000,5,Payme, delivered
+50071,2026-10-03,Sardor Ismoilov,NAMANGAN,Kimchi Kitchen,KOREAN,2,153000,16000,2000,4,PAYME,Delivred
+50072,2026-10-16,ULUGBEK NAZAROVA,toshkent,Burger Bazaar,Fast Food,3,98000,,4000,4,CASH, delivered
+50073,2026-10-09,Feruza Tursunov, Bukhara,Lavash Lab,fast food,1,33000,,8000,5,Cash,Delivred
+50074,2026-10-18,Zarina Saidova,Namangan,Anatolia Grill,Turkish,2,109000,11000,,4,payme,DELIVERED
+50075,2026-11-28,Rustam Abdullaev,samarkand,Doner Point,Turkish,3,137000,,,, Click,Refunded
+50076,2026-10-09,Timur Ismoilov,andijan,Plov Markazi,Uzbek ,4,156000,13000,7000,,PAYME,canceled
+50077,2026-10-05,Shahnoza Khodjaev,TASHKENT,Burger Bazaar, Fast food,4,130000,9000,12000,5,CASH,DELIVERED
+50078,2026-11-23,  Feruza Ismoilov ,Bukhara,Lavash Lab,FAST FOOD,8,252000,8000,,1,CASH,Canceled
+50079,2026-10-19,Jasur Abdullaev,Andijon,Somsa House,UZBEK,8,326000,12000,13000,5,Cash,Delivered
+50080,2026-10-29,Otabek Saidova,NAMANGAN,Somsa House,Uzbek,2,78000,12000,3000,5,card ,Delivred
+50081,2026-11-19,  Shahnoza Ismoilov ,TASHKENT,Crispy Corner,FAST FOOD,4,130000,11000,12000,,Click,Delivred
+50082,2026-10-06,Sevara Abdullaev,Bukhara,Kimchi Kitchen,Korean,4,284000,17000,,4,CASH,Delivred
+50083,2026-10-28,Shahnoza Aliev,Namangan,Pasta Piazza,italian,1,105000,13000,,4,payme, delivered
+50084,2026-11-27,Sevara Karimov,toshkent,Lavash Lab, Fast food,4,138000,,13000,1,PAYME,Refunded
+50085,2026-11-01,Aziz Mirzaeva,namangan,Lavash Lab, Fast food,3,101000,13000,,4,payme,Delivered
+50086,2026-10-17,Bekzod Ismoilov,Samarkand,Seoul Bowl,KOREAN,1,85000,15000,8000,4,Card,Delivred
+50087,2026-11-01,Aziz Rakhimova, Tashkent ,Lagman Lane,uzbek,3,106000,11000,12000,4,PAYME, delivered
+50088,2026-10-14,Rustam Ismoilov,toshkent,Crispy Corner, Fast food,2,61000,,,,Payme,Refunded
+50089,2026-11-19,Otabek Karimov,Tashkent,Plov Markazi,uzbek,1,55000,17000,,3,payme,delivered
+50090,2026-11-27,Zarina Aliev,namangan,Pasta Piazza,italian,2,153000,15000,,,Card,canceled
+50091,2026-10-20,Rustam Tursunov,Toshkent,Plov Markazi,UZBEK,1,47000,13000,,5,card , delivered
+50092,2026-11-22,Rustam Nazarova,andijan,Plov Markazi,uzbek,8,304000,13000,2000,,cash,cancelled
+50093,2026-11-03,Ulugbek Mirzaeva,toshkent,Doner Point,Turkish,2,100000,7000,,5,payme,DELIVERED
+50094,2026-11-06,,Toshkent,Doner Point, Turkish,5,218000,9000,,5,card,Delivered
+50095,2026-10-21,Sevara Yusupova,Buxoro,Seoul Bowl,KOREAN,4,271000,11000,3000,3,CASH,delivered
+50096,2026-10-13,Sardor Ismoilov,namangan,Burger Bazaar, Fast food,1,38000,,3000,3, Click, delivered
+50097,2026-10-09,Timur Saidova,NAMANGAN,Plov Markazi,Uzbek ,4,131000,7000,,5,Payme,DELIVERED
+50098,2026-10-11,Jasur Saidova,Samarkand,Pizza Navo,Italian,3,209000,13000,15000,,payme, delivered
+50099,2026-10-08,Bekzod Ismoilov,toshkent,Crispy Corner,Fast Food,6,209000,11000,,5,Payme,Delivred
+50100,2026-10-13,Rustam Khodjaev,Bukhara,Somsa House,Uzbek ,4,141000,,6000,4,Payme, delivered
+50101,2026-10-04,Nilufar Rakhimova,Andijon,Lagman Lane,UZBEK,2,70000,,12000,5,card,delivered
+50102,2026-10-12,madina nazarova,andijan,Kimchi Kitchen,Korean,2,116000,17000,,5,Card,Delivered
+50103,2026-11-30,,TASHKENT,Seoul Bowl,KOREAN,7,463000,10000,,4,click, delivered
+50104,2026-11-19,Madina Ergasheva, Bukhara,Pasta Piazza,italian,6,391000,12000,12000,4,click,Delivered
+50105,2026-10-16,Zarina Karimov,andijan,Lavash Lab,fast food,1,31000,12000,,,click,DELIVERED
+50106,2026-10-25,Sevara Abdullaev,TASHKENT,Pizza Navo,ITALIAN ,4,325000,14000,4000,, Click,DELIVERED
+50107,2026-10-18,Sevara Yusupova, Bukhara,Plov Markazi,Uzbek ,7,312000,8000,3000,5,Payme,Delivered
+50108,2026-10-12,Shahnoza Saidova,Andijon,Lagman Lane,Uzbek,6,221000,16000,13000,5,Card, delivered
+50109,2026-10-18,Madina Tursunov,Toshkent,Plov Markazi,Uzbek,3,110000,18000,,5,CASH,DELIVERED
+50110,2026-11-19,  Jasur Tursunov ,,Anatolia Grill,Turkish,2,79000,15000,4000,,Cash,Delivered
+50111,2026-11-17,Madina Nazarova, Bukhara,Pizza Navo,Italian,4,332000,,7000,1,card,canceled
+50112,2026-11-19,Bekzod Yusupova,bukhara,Doner Point,Turkish,1,58000,13000,9000,4,card ,DELIVERED
+50113,2026-11-05,Ulugbek Ergasheva,namangan,Lagman Lane,UZBEK,8,327000,17000,,5,Card,Delivered
+50114,2026-10-21,Malika Rakhimova,Bukhara,Crispy Corner,FAST FOOD,6,171000,,6000,3,cash,DELIVERED
+50115,2026-11-22,Ulugbek Aliev,Tashkent,Seoul Bowl,korean,4,262000,5000,12000,5,Payme,Delivered
+50116,2026-11-24,Gulnora Nazarova,Namangan,Lavash Lab, Fast food,1,42000,5000,11000,,card,delivered
+50117,2026-10-20,Javohir Karimov,tashkent,Lagman Lane,Uzbek,1,52000,5000,,4,Payme,Delivered
+50118,2026-10-14,malika saidova,andijan,Lagman Lane,UZBEK,7,302000,11000,,2,PAYME,Cancelled
+50119,2026-10-28,  Bekzod Ismoilov , Tashkent ,Plov Markazi,uzbek,5,188000,8000,,4,Cash,DELIVERED
+50120,2026-11-06,Sardor Mirzaeva,Buxoro,Pizza Navo,ITALIAN ,6,493000,9000,,2,Payme,Delivered
+50121,2026-10-10,Ulugbek Aliev,Namangan,Burger Bazaar,Fast Food,2,52000,13000,,,card, delivered
+50122,2026-10-31,Madina Khodjaev,Samarkand,Pizza Navo,italian,2,160000,,13000,1,cash,DELIVERED
+50123,2026-10-07,timur mirzaeva,SAMARKAND ,Plov Markazi,uzbek,4,138000,11000,12000,4,Payme,Delivred
+50124,2026-10-28,Timur Nazarova,samarkand,Kimchi Kitchen,KOREAN,3,176000,12000,,5,Card,delivered
+50125,2026-10-03,timur khodjaev,toshkent,Anatolia Grill,Turkish,5,193000,,10000,4, Click,DELIVERED
+50126,2026-11-18,aziz mirzaeva,Buxoro,Burger Bazaar,Fast Food,1,29000,,6000,4,card,delivered
+50127,2026-11-21,Timur Mirzaeva,TASHKENT,Pasta Piazza,Italian,2,163000,14000,12000,5,Cash,DELIVERED
+50128,2026-11-16,,toshkent,Somsa House,Uzbek,2,61000,,,4,Click,DELIVERED
+50129,2026-11-17,Gulnora Khodjaev,Toshkent,Pizza Navo,italian,2,147000,15000,,,card , delivered
+50130,2026-10-18,  Otabek Ergasheva , Tashkent ,Lavash Lab,fast food,1,31000,6000,,1,card ,delivered
+50131,2026-10-04,Zarina Rakhimova, Tashkent ,Lavash Lab,fast food,1,20000,9000,6000,,Cash,Canceled
+50132,2026-10-22,Aziz Nazarova,TASHKENT,Seoul Bowl,korean,2,101000,,4000,4,Cash,Delivered
+50133,2026-10-21,ULUGBEK KHODJAEV, Tashkent ,Crispy Corner, Fast food,1,23000,6000,8000,2,Cash,Refund
+50134,2026-10-30,Shahnoza Aliev,NAMANGAN,Pasta Piazza,ITALIAN ,8,646000,9000,3000,,payme,Refund
+50135,2026-10-08,Rustam Karimov,Bukhara,Lagman Lane,Uzbek ,5,196000,16000,,4,card ,Delivered
+50136,2026-11-21,Dilnoza Ismoilov,Andijan,Plov Markazi,uzbek,2,88000,12000,,3,CASH,delivered
+50137,2026-11-14,rustam aliev,,Somsa House,UZBEK,6,267000,13000,10000,4,card,Delivered
+50138,2026-10-08,Shahnoza Saidova,SAMARKAND ,Pizza Navo,ITALIAN ,6,469000,,13000,5,payme,Delivred
+50139,2026-10-14,Akmal Saidova,samarkand,Lagman Lane,UZBEK,1,53000,,,5,payme,delivered
+50140,2026-11-01,nilufar mirzaeva,tashkent,Plov Markazi,Uzbek,3,105000,11000,,4,click,delivered
+50141,2026-10-02,nilufar yusupova,NAMANGAN,Somsa House,Uzbek,6,276000,,14000,5,cash,DELIVERED
+50142,2026-10-01,  Nilufar Mirzaeva ,TASHKENT,Somsa House,uzbek,1,54000,6000,6000,3,card ,delivered
+50143,2026-11-20,Akmal Aliev,Andijan,Burger Bazaar,FAST FOOD,3,100000,18000,,,card,DELIVERED
+50144,2026-10-29,Feruza Ergasheva,Toshkent,Crispy Corner,FAST FOOD,3,105000,13000,,4,payme,Delivered
+50145,2026-10-04,Otabek Karimov, Bukhara,Pasta Piazza,italian,2,130000,9000,11000,3,Click,Delivred
+50146,2026-11-18,Dilnoza Khodjaev,Tashkent,Plov Markazi,Uzbek,2,81000,6000,,5,Click,Delivered
+50147,2026-10-05,otabek yusupova,Andijon,Crispy Corner,FAST FOOD,4,136000,11000,,5,PAYME,delivered
+50148,2026-10-07,  Shahnoza Karimov ,Samarqand,Burger Bazaar, Fast food,1,43000,8000,,, Click,delivered
+50149,2026-11-24,gulnora aliev,andijan,Pasta Piazza,Italian,3,260000,12000,3000,3, Click,refunded
+50150,2026-10-25,Bekzod Ergasheva,TASHKENT,Lavash Lab, Fast food,3,106000,15000,14000,,Payme,DELIVERED
+50151,2026-10-15,Zarina Yusupova,andijan,Lagman Lane,uzbek,2,64000,14000,5000,,Card,Delivred
+50152,2026-11-18,Bekzod Mirzaeva, Tashkent ,Plov Markazi,UZBEK,8,283000,15000,,1,click,Refund
+50153,2026-11-28,Zarina Khodjaev, Tashkent ,Plov Markazi,Uzbek,1,28000,9000,14000,,Click,delivered
+50154,2026-10-09,SEVARA ERGASHEVA,namangan,Anatolia Grill, Turkish,1,46000,,6000,1,payme,cancelled
+50155,2026-10-25,  Akmal Mirzaeva ,Toshkent,Burger Bazaar, Fast food,5,170000,13000,,2,Card,Delivred
+50156,2026-11-28,Aziz Saidova,Andijan,Lavash Lab,fast food,4,134000,,,5,card,Delivered
+50157,2026-10-21,Nilufar Mirzaeva,TASHKENT,Anatolia Grill,Turkish,3,143000,8000,10000,,Payme,cancelled
+50158,2026-11-09,Nilufar Rakhimova,samarkand,Lagman Lane,Uzbek ,5,162000,11000,6000,4,Cash, delivered
+50159,2026-11-26,  Dilnoza Aliev ,Buxoro,Seoul Bowl,korean,5,333000,12000,13000,5,Cash,DELIVERED
+50160,2026-10-22,ZARINA KARIMOV,Tashkent,Seoul Bowl,korean,2,128000,,7000,3,CASH,delivered
+50161,2026-11-17,Shahnoza Nazarova,Toshkent,Seoul Bowl,KOREAN,1,76000,16000,13000,4,card,delivered
+50162,2026-10-04,Otabek Ismoilov,tashkent,Somsa House,UZBEK,3,133000,13000,4000,,payme,Delivered
+50163,2026-10-20,  Zarina Aliev ,tashkent,Burger Bazaar,FAST FOOD,1,20000,5000,15000,5,Payme,DELIVERED
+50164,2026-10-22,Kamola Tursunov,Andijan,Somsa House,UZBEK,1,39000,18000,,3,Payme,Delivred
+50165,2026-11-23,Javohir Tursunov,SAMARKAND ,Somsa House,Uzbek,3,134000,15000,14000,5,Card,Delivred
+50166,2026-11-16,Shahnoza Rakhimova,Toshkent,Somsa House,Uzbek ,4,146000,13000,14000,5,Payme,Delivred
+50167,2026-10-27,Kamola Saidova,samarkand,Burger Bazaar,fast food,1,41000,13000,11000,,card ,Canceled
+50168,2026-11-18,Timur Ismoilov,TASHKENT,Lagman Lane,uzbek,4,151000,7000,8000,4,Card,DELIVERED
+50169,2026-10-09,bekzod nazarova,Samarqand,Crispy Corner, Fast food,3,105000,16000,14000,5,click,Delivered
+50170,2026-11-16,Bekzod Rakhimova,tashkent,Burger Bazaar,FAST FOOD,2,72000,15000,,3,click,Delivered
+50171,2026-10-25,,,Burger Bazaar,fast food,1,21000,11000,5000,,Click,DELIVERED
+50172,2026-11-02,,NAMANGAN,Plov Markazi,UZBEK,5,182000,7000,6000,,Click,Canceled
+50173,2026-11-10,Sevara Karimov,Andijan,Crispy Corner, Fast food,3,102000,10000,2000,5, Click,delivered
+50174,2026-10-25,Timur Yusupova,NAMANGAN,Lavash Lab,fast food,6,170000,16000,5000,5,Cash,DELIVERED
+50175,2026-10-10,Akmal Khodjaev,SAMARKAND ,Burger Bazaar, Fast food,4,146000,8000,5000,5,click,delivered
+50176,2026-11-12,  Aziz Abdullaev ,toshkent,Seoul Bowl,korean,5,297000,6000,7000,2,Card,Refunded
+50177,2026-10-07,Nilufar Mirzaeva,Samarkand,Lavash Lab,FAST FOOD,3,86000,,,5,Card,Delivred
+50178,2026-11-18,Jasur Nazarova, Tashkent ,Plov Markazi,Uzbek,3,113000,14000,8000,4,cash,DELIVERED
+50179,2026-11-08,Zarina Tursunov, Bukhara,Plov Markazi,UZBEK,6,258000,,,5,Card,DELIVERED
+50180,2026-10-23,  Kamola Tursunov ,Tashkent,Lagman Lane,uzbek,1,27000,15000,7000,4,Cash,delivered
+50181,2026-10-07,Feruza Khodjaev,,Lagman Lane,uzbek,5,185000,12000,6000,5, Click,delivered
+50182,2026-11-27,,namangan,Kimchi Kitchen,Korean,7,446000,11000,4000,, Click,DELIVERED
+50183,2026-11-26,Gulnora Mirzaeva,,Plov Markazi,Uzbek ,2,77000,12000,,,payme,DELIVERED
+50184,2026-11-10,Akmal Rakhimova, Bukhara,Burger Bazaar,FAST FOOD,7,214000,12000,6000,3,Cash,DELIVERED
+50185,2026-10-22,  Malika Mirzaeva ,NAMANGAN,Lavash Lab,FAST FOOD,3,112000,6000,,2, Click,canceled
+50186,2026-11-10,Otabek Aliev,SAMARKAND ,Somsa House,UZBEK,4,115000,6000,,5,Payme,DELIVERED
+50187,2026-11-12,Rustam Mirzaeva,TASHKENT,Burger Bazaar, Fast food,2,74000,16000,14000,3,card ,Delivered
+50188,2026-10-25,  Rustam Ergasheva ,Toshkent,Somsa House,Uzbek ,3,141000,13000,10000,5,cash, delivered
+50189,2026-11-27,Dilnoza Aliev,tashkent,Anatolia Grill,Turkish,2,89000,,9000,, Click,canceled
+50190,2026-11-06,Ulugbek Aliev,bukhara,Plov Markazi,UZBEK,4,120000,9000,6000,,Click,canceled
+50191,2026-11-17,Malika Tursunov,Toshkent,Lagman Lane,Uzbek,3,111000,,13000,,CASH,Delivered
+50192,2026-11-12,aziz mirzaeva,Tashkent,Lagman Lane,UZBEK,2,67000,5000,,5,card ,Delivred
+50193,2026-11-21,Akmal Ismoilov,Andijon,Kimchi Kitchen,Korean,2,132000,10000,15000,4,Payme,Delivered
+50194,2026-11-07,malika ismoilov,Toshkent,Lavash Lab,Fast Food,2,59000,15000,,3,Payme, delivered
+50195,2026-10-27,,samarkand,Kimchi Kitchen,Korean,2,138000,13000,,5,Cash,DELIVERED
+50196,2026-10-17,Bekzod Nazarova,Samarkand,Somsa House,UZBEK,2,61000,11000,,4,Payme,delivered
+50197,2026-10-08,,Buxoro,Somsa House,uzbek,5,171000,11000,14000,,CASH,Delivered
+50198,2026-10-01,Kamola Khodjaev,bukhara,Doner Point,turkish,1,46000,9000,,,PAYME,DELIVERED
+50199,2026-11-04,Dilnoza Aliev,toshkent,Lagman Lane,Uzbek ,3,127000,13000,,3,PAYME, delivered
+50200,2026-10-01,dilnoza saidova,Bukhara,Burger Bazaar,Fast Food,2,74000,8000,14000,5,card ,Delivered
+50201,2026-11-06,Aziz Ismoilov,namangan,Plov Markazi,Uzbek ,1,31000,9000,,5,Card,Delivered
+50202,2026-11-27,Otabek Khodjaev,toshkent,Seoul Bowl,korean,7,464000,6000,,,payme,Canceled
+50203,2026-10-17,Rustam Yusupova,Samarqand,Doner Point, Turkish,2,101000,8000,,1, Click,Cancelled
+50204,2026-11-16,Kamola Ergasheva,Samarkand,Burger Bazaar,fast food,3,110000,12000,,,cash,delivered
+50205,2026-10-04,Timur Ergasheva, Bukhara,Pizza Navo,ITALIAN ,2,179000,7000,3000,,Payme,DELIVERED
+50206,2026-11-15,Nilufar Karimov,Samarqand,Lavash Lab,Fast Food,2,67000,8000,13000,1,payme,Refunded
+50207,2026-11-01,Sardor Rakhimova,namangan,Seoul Bowl,Korean,6,414000,15000,,2,click,canceled
+50208,2026-10-02,Nilufar Karimov,NAMANGAN,Burger Bazaar,fast food,8,259000,13000,6000,,Payme,DELIVERED
+50209,2026-10-12,Timur Mirzaeva,NAMANGAN,Anatolia Grill,Turkish,3,126000,17000,10000,5,click,Delivred
+50210,2026-11-19,Aziz Saidova,Andijan,Doner Point, Turkish,2,95000,,10000,,Payme, delivered
+50211,2026-10-30,Madina Saidova,Bukhara,Pizza Navo,Italian,4,384000,8000,,2,Card,canceled
+50212,2026-11-26,Ulugbek Nazarova,tashkent,Pasta Piazza,ITALIAN ,1,81000,9000,8000,5,Click, delivered
+50213,2026-10-26,  Sardor Nazarova ,Andijan,Pasta Piazza,Italian,1,86000,5000,,5,payme,Delivered
+50214,2026-10-28,  Zarina Karimov ,,Doner Point,Turkish,4,162000,,14000,5,card ,delivered
+50215,2026-10-29,Akmal Saidova,tashkent,Seoul Bowl,Korean,2,144000,,7000,5,PAYME,Delivred
+50216,2026-11-28,Malika Ergasheva,tashkent,Burger Bazaar,Fast Food,1,20000,9000,,5,Cash,DELIVERED
+50217,2026-10-09,Aziz Aliev,SAMARKAND ,Lagman Lane,Uzbek,3,105000,6000,9000,4,Cash,Delivered
+50218,2026-10-03,TIMUR NAZAROVA,Bukhara,Burger Bazaar,Fast Food,3,84000,17000,12000,5,Payme,DELIVERED
+50219,2026-11-30,Kamola Rakhimova,tashkent,Lagman Lane,Uzbek,3,94000,6000,,4,Click,DELIVERED
+50220,2026-11-23,Rustam Rakhimova,tashkent,Crispy Corner,Fast Food,2,74000,13000,,4,card,delivered
+50221,2026-10-14,Kamola Tursunov,bukhara,Lagman Lane,Uzbek,2,66000,11000,8000,1,payme,Refund
+50222,2026-11-19,Dilnoza Aliev,SAMARKAND ,Pizza Navo,italian,5,445000,10000,14000,,Click,Refund
+50223,2026-10-30,Dilnoza Aliev,toshkent,Crispy Corner,FAST FOOD,4,143000,14000,12000,4,click,Delivered
+50224,2026-11-27,timur tursunov,bukhara,Crispy Corner,Fast Food,2,62000,9000,,,CASH,Delivred
+50225,2026-11-14,Malika Tursunov,,Somsa House,Uzbek ,1,34000,10000,,3,card,Delivered
+50226,2026-10-14,ZARINA KHODJAEV,namangan,Crispy Corner,fast food,2,63000,16000,11000,,Card,canceled
+50227,2026-11-22,Sardor Abdullaev, Tashkent ,Seoul Bowl,KOREAN,2,120000,17000,6000,,payme,DELIVERED
+50228,2026-11-29,shahnoza saidova,TASHKENT,Lavash Lab,FAST FOOD,8,260000,11000,8000,5, Click, delivered
+50229,2026-10-05,Shahnoza Mirzaeva,TASHKENT,Lavash Lab,FAST FOOD,2,82000,13000,8000,,Card,Delivred
+50230,2026-10-16,Madina Yusupova,Toshkent,Kimchi Kitchen,Korean,1,61000,8000,5000,5,click,DELIVERED
+50231,2026-10-26,Dilnoza Khodjaev,tashkent,Somsa House,Uzbek,5,218000,8000,15000,1,Cash,canceled
+50232,2026-10-23,TIMUR YUSUPOVA,toshkent,Crispy Corner,Fast Food,3,117000,15000,7000,,Card, delivered
+50233,2026-11-06,Malika Khodjaev,Bukhara,Seoul Bowl,korean,1,68000,9000,,, Click,Delivred
+50234,2026-10-19,Gulnora Mirzaeva,samarkand,Plov Markazi,uzbek,5,210000,5000,4000,2,card ,delivered
+50235,2026-11-16,javohir tursunov,namangan,Plov Markazi,uzbek,1,51000,13000,,4,Click,delivered
+50236,2026-10-31,  Javohir Ergasheva ,andijan,Pasta Piazza,Italian,1,85000,16000,,,card,Delivred
+50237,2026-11-05,  Ulugbek Ergasheva , Bukhara,Lavash Lab, Fast food,4,144000,6000,,5,card,Delivred
+50238,2026-10-15,Dilnoza Ismoilov,Samarkand,Somsa House,Uzbek,1,38000,,9000,1,payme,Canceled
+50239,2026-11-16,Timur Mirzaeva, Tashkent ,Crispy Corner,fast food,2,69000,9000,6000,5,payme,DELIVERED
+50240,2026-10-19,Nilufar Aliev,Namangan,Seoul Bowl,KOREAN,4,286000,,,1,CASH,cancelled
+50241,2026-11-12,Madina Abdullaev,Samarkand,Lavash Lab,Fast Food,5,181000,,,4,click,DELIVERED
+50242,2026-10-11,sardor rakhimova,Samarkand,Lagman Lane,Uzbek,2,69000,15000,8000,5,card,Delivered
+50243,2026-10-04,Kamola Abdullaev,samarkand,Somsa House,Uzbek ,2,95000,8000,,4,payme,Delivered
+50244,2026-11-03,Madina Nazarova,Andijan,Plov Markazi,Uzbek,8,270000,9000,,,card ,DELIVERED
+50245,2026-11-27,Nilufar Mirzaeva,Samarqand,Pizza Navo,italian,1,75000,17000,,3,CASH,Cancelled
+50246,2026-11-19,Nilufar Saidova,tashkent,Somsa House,Uzbek,2,89000,16000,7000,5,card ,Delivered
+50247,2026-10-18,Gulnora Khodjaev,namangan,Plov Markazi,Uzbek,4,204000,,12000,5,Payme,Delivered
+50248,2026-11-28,Akmal Saidova,Buxoro,Seoul Bowl,Korean,1,45000,9000,,5,Payme,Delivred
+50249,2026-10-26,bekzod khodjaev,toshkent,Plov Markazi,Uzbek ,5,202000,17000,7000,,cash,DELIVERED
+50250,2026-10-29,Sardor Khodjaev,Samarqand,Kimchi Kitchen,Korean,4,287000,,11000,5,Cash,Delivred
+50251,2026-11-30,Bekzod Karimov,tashkent,Plov Markazi,Uzbek,4,160000,8000,13000,4,click,cancelled
+50252,2026-10-08,Madina Saidova, Tashkent ,Somsa House,Uzbek,6,200000,11000,13000,,Click,Canceled
+50253,2026-10-25,Feruza Saidova,Tashkent,Crispy Corner,Fast Food,7,219000,,9000,4,card,Delivred
+50254,2026-11-15,Feruza Khodjaev,,Anatolia Grill,Turkish,3,118000,18000,7000,4, Click, delivered
+50255,2026-10-05,Kamola Tursunov,Tashkent,Doner Point,Turkish,1,45000,10000,6000,1,PAYME,canceled
+50256,2026-10-05,Malika Ismoilov, Tashkent ,Somsa House,UZBEK,5,198000,16000,3000,4,click,delivered
+50257,2026-10-14,Aziz Abdullaev,bukhara,Pizza Navo,Italian,4,292000,10000,5000,,Payme,Cancelled
+50258,2026-11-23,Sardor Karimov,Namangan,Lavash Lab, Fast food,4,138000,7000,15000,4,click, delivered
+50259,2026-10-14,Javohir Karimov,Namangan,Seoul Bowl,Korean,2,113000,10000,7000,,cash,Delivered
+50260,2026-11-08,Sardor Khodjaev,samarkand,Somsa House,Uzbek ,1,54000,15000,,5,CASH,DELIVERED
+50261,2026-11-22,Shahnoza Ismoilov,SAMARKAND ,Seoul Bowl,Korean,4,302000,7000,10000,4,Card,Delivred
+50262,2026-10-22,Shahnoza Saidova,Toshkent,Burger Bazaar, Fast food,8,267000,10000,,,CASH,DELIVERED
+50263,2026-11-16,  Bekzod Ergasheva ,andijan,Lagman Lane,UZBEK,3,109000,13000,,4,Click,Delivered
+50264,2026-10-09,Otabek Abdullaev,Samarkand,Lavash Lab,Fast Food,3,123000,10000,15000,5,payme,Delivred
+50265,2026-10-23,Javohir Mirzaeva,,Lagman Lane,Uzbek ,4,137000,15000,,4,Payme,DELIVERED
+50266,2026-11-11,Javohir Ergasheva,Samarkand,Burger Bazaar,fast food,5,143000,6000,,5,payme,Delivred
+50267,2026-10-30,Bekzod Aliev,Namangan,Burger Bazaar,FAST FOOD,2,67000,13000,13000,,Card,Refunded
+50268,2026-10-07,Nilufar Khodjaev,Toshkent,Plov Markazi,Uzbek ,3,144000,10000,,,CASH, delivered
+50269,2026-11-26,Otabek Karimov,SAMARKAND ,Lagman Lane,Uzbek,1,51000,11000,,,Payme,Delivred
+50270,2026-11-07,Kamola Ergasheva,Andijon,Burger Bazaar,FAST FOOD,4,128000,8000,,3,cash, delivered
+50271,2026-10-10,Zarina Ismoilov, Tashkent ,Plov Markazi,Uzbek,2,77000,9000,,3,cash,Delivered
+50272,2026-11-26,Gulnora Karimov,tashkent,Kimchi Kitchen,Korean,5,340000,7000,8000,,payme,Delivered
+50273,2026-11-16,Rustam Abdullaev,Toshkent,Doner Point,Turkish,3,104000,9000,,4,Click,delivered
+50274,2026-11-10,Javohir Khodjaev,Buxoro,Lavash Lab,fast food,5,135000,17000,,4,CASH,DELIVERED
+50275,2026-10-19,Rustam Aliev,tashkent,Doner Point, Turkish,3,138000,16000,10000,5,Cash,Delivred
+50276,2026-11-03,Sevara Nazarova,TASHKENT,Seoul Bowl,korean,2,126000,7000,8000,,PAYME,Refund
+50277,2026-11-18,Feruza Saidova,Namangan,Doner Point,turkish,4,176000,,,4,card,DELIVERED
+50278,2026-10-18,Sevara Karimov,Bukhara,Pasta Piazza,ITALIAN ,1,83000,6000,4000,5,Click,delivered
+50279,2026-11-17,Otabek Mirzaeva,NAMANGAN,Lavash Lab,Fast Food,1,26000,,13000,,card ,canceled
+50280,2026-11-08,Gulnora Khodjaev,,Anatolia Grill,turkish,4,158000,5000,,5,Card,Delivred
+50281,2026-10-31,  Zarina Saidova ,samarkand,Plov Markazi,Uzbek ,7,257000,15000,5000,, Click,Delivered
+50282,2026-10-17,Shahnoza Nazarova,Andijan,Pizza Navo,ITALIAN ,1,51000,,,5,click, delivered
+50283,2026-11-23,Sardor Karimov,Buxoro,Doner Point,Turkish,6,250000,12000,10000,,click, delivered
+50284,2026-10-14,Aziz Ergasheva,Namangan,Doner Point,turkish,5,221000,11000,5000,,Card,delivered
+50285,2026-11-12,Ulugbek Abdullaev,Bukhara,Doner Point, Turkish,4,195000,12000,5000,4,Click,Delivred
+50286,2026-10-19,Akmal Yusupova,SAMARKAND ,Plov Markazi,uzbek,2,56000,11000,,5,CASH,delivered
+50287,2026-11-05,Nilufar Saidova,SAMARKAND ,Kimchi Kitchen,korean,3,211000,,8000,,PAYME,delivered
+50288,2026-11-03,Otabek Saidova,NAMANGAN,Kimchi Kitchen,KOREAN,2,136000,15000,5000,3,card ,DELIVERED
+50289,2026-11-14,Jasur Saidova,Namangan,Plov Markazi,Uzbek,1,39000,9000,11000,5,Cash,DELIVERED
+50290,2026-10-03,Feruza Aliev,tashkent,Seoul Bowl,KOREAN,3,188000,10000,6000,4,CASH,DELIVERED
+50291,2026-11-30,Ulugbek Khodjaev,bukhara,Plov Markazi,Uzbek ,4,186000,9000,3000,,Cash,DELIVERED
+50292,2026-10-31,aziz nazarova,NAMANGAN,Seoul Bowl,korean,1,45000,8000,12000,5,Card,Delivred
+50293,2026-10-21,ULUGBEK RAKHIMOVA,TASHKENT,Lagman Lane,Uzbek,6,211000,15000,,4,PAYME,delivered
+50294,2026-10-28,Sevara Saidova,namangan,Seoul Bowl,Korean,3,242000,,11000,, Click,Refunded
+50295,2026-10-23,Sardor Nazarova,Bukhara,Plov Markazi,UZBEK,1,54000,8000,4000,,PAYME,delivered
+50296,2026-11-07,  Ulugbek Karimov ,andijan,Crispy Corner, Fast food,2,81000,7000,15000,2, Click,refunded
+50297,2026-11-10,javohir saidova, Bukhara,Pizza Navo,italian,6,472000,6000,,4,cash,Delivered
+50298,2026-11-26,Shahnoza Abdullaev,,Crispy Corner, Fast food,1,31000,14000,14000,4,Payme,DELIVERED
+50299,2026-10-25,Feruza Saidova,bukhara,Lavash Lab, Fast food,1,44000,10000,2000,5,Click,Delivered
+50300,2026-11-07,AKMAL YUSUPOVA,tashkent,Burger Bazaar,fast food,4,135000,14000,12000,1,payme,Cancelled

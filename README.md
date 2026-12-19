@@ -15,6 +15,22 @@ problem → review together.** Roughly half the hour is participants coding.
 Topics: inspection · selection & filtering · cleaning text · missing values &
 duplicates · data types & invalid values · derived columns · `groupby`.
 
+### Session 1 practice exercise
+
+`session1_practice_*.ipynb` is a single end-to-end exercise on a **new
+dataset** (`data/food_delivery_orders.csv`, food-delivery orders across five
+Uzbek cities). It reuses Session 1 **sections 3–10 only**: inspection,
+selecting & filtering, cleaning text (including mapping alternative spellings)
+and missing values. It uses no technique introduced later (no de-duplication,
+type conversion, derived columns or `groupby`), so it works as homework or as
+a second lab after the first half of Session 1.
+
+Participants answer a manager's question on the raw data, clean it, and answer
+again: the raw filter finds 2 of the 19 matching orders. The missing-values task
+shows why a missing `rating` must stay `NaN` (average 3.95) instead of being
+filled with 0 (average 2.88). Built-in check cells let participants verify their
+cleaning.
+
 ## Session 2 — Selection & Group-Level Analysis
 
 Continues with the cleaned orders from Session 1, so participants already know
@@ -35,15 +51,20 @@ The idea the session is built around:
 pandas_tutorial_q3_2026/
 ├── data/
 │   ├── messy_sales.csv            # generated dataset (~420 rows), session 1
+│   ├── food_delivery_orders.csv   # generated dataset (300 rows), session 1 practice
 │   └── cleaned_orders.csv         # session 1's output (252 rows), session 2
 ├── notebooks/
 │   ├── session1_participant.ipynb # hand this out — exercises are blank
 │   ├── session1_instructor.ipynb  # solutions filled in, with outputs
+│   ├── session1_practice_participant.ipynb  # practice exercise, sections 3–10
+│   ├── session1_practice_instructor.ipynb   # its solutions, with outputs
 │   ├── session2_participant.ipynb
 │   └── session2_instructor.ipynb
 ├── generate_dataset.py            # regenerates data/messy_sales.csv (seeded)
+├── generate_practice_dataset.py   # regenerates data/food_delivery_orders.csv (seeded)
 ├── make_cleaned_dataset.py        # replays session 1 -> data/cleaned_orders.csv
 ├── build_notebooks.py             # regenerates the session 1 notebooks
+├── build_session1_practice.py     # regenerates the session 1 practice notebooks
 ├── build_session2.py              # regenerates the session 2 notebooks
 ├── nb_helpers.py                  # shared notebook-building helpers
 ├── requirements.txt               # pip dependencies
@@ -109,6 +130,9 @@ python generate_dataset.py      # rewrites data/messy_sales.csv
 python make_cleaned_dataset.py  # rewrites data/cleaned_orders.csv
 python build_notebooks.py       # rewrites the session 1 notebooks
 python build_session2.py        # rewrites the session 2 notebooks
+
+python generate_practice_dataset.py  # rewrites data/food_delivery_orders.csv
+python build_session1_practice.py    # rewrites the session 1 practice notebooks
 ```
 
 Run them in that order — each step consumes the previous step's output.
