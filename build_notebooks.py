@@ -322,9 +322,15 @@ print("After drop:", df.duplicated().sum())
     code("""
 df.dtypes
 """),
-    md("**Dates** are text. Coerce invalid ones to `NaT` instead of erroring:"),
+    md("""
+**Dates** are text, in three different formats (`2024-06-14`, `2024/10/21`,
+`08/13/2024`). By default pandas guesses **one** format for the whole column,
+so every row in the other formats would silently become `NaT`.
+`format="mixed"` parses each value on its own, and `errors="coerce"` turns
+the genuinely invalid ones into `NaT` instead of raising an error:
+"""),
     code("""
-df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce")
+df["order_date"] = pd.to_datetime(df["order_date"], format="mixed", errors="coerce")
 df["order_date"].head()
 """),
     md("**unit_price** has `$` and commas — strip them, then convert:"),
