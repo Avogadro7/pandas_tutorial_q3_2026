@@ -1,0 +1,369 @@
+"""Build the Lesson 3 notebooks: the index, .loc, .iloc and a first groupby.
+
+Run:  python build_lesson3.py
+Output:
+  notebooks/lesson3_loc_iloc_groupby_participant.ipynb
+  notebooks/lesson3_loc_iloc_groupby_instructor.ipynb
+
+First half of Session 2 in the unit format: one small concept per unit,
+taught as  example -> instructor writes -> student writes.
+"""
+
+from nb_helpers import build_pair, code, md, unit
+
+CELLS = [
+    md("""
+# Lesson 3 — Choosing Data and a First Look at Groups
+
+Today we work with the **cleaned** orders, the result of the last two lessons.
+One row is still **one order**.
+
+**How every unit works**
+
+1. **Example:** a worked example and *why* it's needed.
+2. **Instructor writes:** the instructor solves a similar problem live. Type
+   along.
+3. **Your turn:** you solve a third, slightly different problem yourself.
+
+| Unit | Idea |
+|---|---|
+| 1 | The index: labels vs positions |
+| 2 | Choosing rows and columns with `.loc[]` |
+| 3 | Changing values with `.loc[]` |
+| 4 | Choosing by position with `.iloc[]` |
+| 5 | Summarising groups with `groupby()` |
+| 6 | Counting rows per group |
+"""),
+
+    md("""
+## Loading the data
+
+Just run this. A CSV file only stores text, so we convert `order_date` back
+into real dates after loading (Lesson 2, Unit 4).
+"""),
+    code("""
+import pandas as pd
+
+df = pd.read_csv("../data/cleaned_orders.csv")
+df["order_date"] = pd.to_datetime(df["order_date"])
+
+print(df.shape)
+df.head()
+"""),
+
+    # Unit 1 ----------------------------------------------------------------
+    *unit(
+        1, "The index: labels vs positions",
+        """
+The bold numbers on the left of every table are the **index**: a *label* for
+each row. Right after loading, label and position are the same (0, 1, 2…).
+After a filter they stop matching. The next units depend on this difference.
+""",
+        [
+            code("""
+df.index
+"""),
+            md("Filter the Seoul orders and look at the labels on the left. They are **not** 0, 1, 2…"),
+            code("""
+seoul = df[df["city"] == "Seoul"]
+seoul.head()
+"""),
+            md("""
+Each row kept its **original label**. The first Seoul row is at *position* 0
+of `seoul`, but its *label* is whatever it was in `df`.
+
+`reset_index(drop=True)` gives fresh labels 0, 1, 2… (`drop=True` throws the
+old labels away instead of keeping them as a column):
+"""),
+            code("""
+seoul = seoul.reset_index(drop=True)
+seoul.head()
+"""),
+        ],
+        """
+Filter the **Busan** orders into `busan`. What is the **label** of its
+first row? Then reset the index and check the first label again.
+""",
+        """
+busan = df[df["city"] == "Busan"]
+print("First label before:", busan.index[0])
+
+busan = busan.reset_index(drop=True)
+print("First label after: ", busan.index[0])
+""",
+        """
+Filter the **cancelled** orders into `cancelled`. How many rows does it have,
+and what is the **largest label** in its index (`.index.max()`)? Why is the
+largest label bigger than the number of rows?
+""",
+        """
+cancelled = df[df["status"] == "cancelled"]
+print("Rows:", len(cancelled))
+print("Largest label:", cancelled.index.max())
+# The labels come from df. We kept only some rows, so the labels have gaps.
+""",
+    ),
+
+    # Unit 2 ----------------------------------------------------------------
+    *unit(
+        2, "Choosing rows and columns with `.loc[]`",
+        """
+So far we filtered with `df[condition]` and then picked columns separately.
+`.loc[]` does both in one step and reads like a question: *which rows, which
+columns?*
+
+```python
+df.loc[rows, columns]
+```
+""",
+        [
+            md("Rows by a condition, columns by name:"),
+            code("""
+completed = df.loc[
+    df["status"] == "completed",                       # which rows
+    ["order_id", "customer_name", "city", "net_total"]  # which columns
+]
+completed.head()
+"""),
+            md("One row by its **label**, one column by name, gives a single value:"),
+            code("""
+df.loc[5, "product"]
+"""),
+        ],
+        """
+Show **Seoul** orders with a `net_total` above **500**. Keep only
+`order_id`, `product` and `net_total`.
+""",
+        """
+df.loc[
+    (df["city"] == "Seoul") & (df["net_total"] > 500),
+    ["order_id", "product", "net_total"]
+]
+""",
+        """
+Show **cancelled Electronics** orders with the columns `order_id`,
+`customer_name` and `net_total`, sorted from largest to smallest `net_total`.
+""",
+        """
+df.loc[
+    (df["status"] == "cancelled") & (df["category"] == "Electronics"),
+    ["order_id", "customer_name", "net_total"]
+].sort_values("net_total", ascending=False)
+""",
+    ),
+
+    # Unit 3 ----------------------------------------------------------------
+    *unit(
+        3, "Changing values with `.loc[]`",
+        """
+To change only *some* rows, we need to say which rows **and** which column in
+one step. The tempting way doesn't work:
+
+```python
+df[df["city"] == "Unknown"]["city"] = "Not recorded"   # ❌ changes a copy
+```
+
+The filter makes a **copy**, the copy gets changed, and `df` stays the same.
+`.loc[rows, column] = value` changes `df` itself.
+""",
+        [
+            md("Give every order a size label. Start everyone as `\"small\"`, then change only the big ones:"),
+            code("""
+df["order_size"] = "small"
+df.loc[df["net_total"] > 500, "order_size"] = "large"
+
+df["order_size"].value_counts()
+"""),
+        ],
+        """
+Create a `priority` column: `"normal"` for every order, then `"bulk"` for
+orders with a **quantity of 5 or more**. How many bulk orders are there?
+""",
+        """
+df["priority"] = "normal"
+df.loc[df["quantity"] >= 5, "priority"] = "bulk"
+
+df["priority"].value_counts()
+""",
+        """
+Orders with no recorded customer say `"Unknown Customer"`. Change them to
+`"Guest"` using `.loc[]`, then check that no `"Unknown Customer"` is left.
+""",
+        """
+df.loc[df["customer_name"] == "Unknown Customer", "customer_name"] = "Guest"
+
+print("Guests:", (df["customer_name"] == "Guest").sum())
+print("Unknown left:", (df["customer_name"] == "Unknown Customer").sum())
+""",
+    ),
+
+    # Unit 4 ----------------------------------------------------------------
+    *unit(
+        4, "Choosing by position with `.iloc[]`",
+        """
+`.iloc[]` ignores labels and counts **positions**, like a Python list. It's
+handy for *looking at* a piece of the table: the first rows, the last rows, a
+block in the middle.
+
+```python
+df.iloc[row_positions, column_positions]
+```
+
+Same slicing rules as Python lists: counting starts at 0, and the end is
+**not included**.
+""",
+        [
+            md("First 5 rows, first 4 columns (positions 0–4 and 0–3):"),
+            code("""
+df.iloc[:5, :4]
+"""),
+            md("Last 3 rows (negative positions count from the end):"),
+            code("""
+df.iloc[-3:]
+"""),
+            md("Specific positions, given as a list:"),
+            code("""
+df.iloc[[0, 10, 20], [0, 4, 11]]
+"""),
+        ],
+        """
+Show rows at positions **10 to 19** and columns at positions **2 to 5**.
+Then show the **last 5 rows** with only the **first 3 columns**.
+""",
+        """
+print(df.iloc[10:20, 2:6])
+print(df.iloc[-5:, :3])
+""",
+        """
+Show rows **100 to 104** with only the **last 2 columns**. Then get the
+single value at row position 2, column position 5.
+""",
+        """
+print(df.iloc[100:105, -2:])
+print(df.iloc[2, 5])
+""",
+    ),
+
+    md("""
+### Quick check: `.loc` or `.iloc`?
+
+| I want… | Use |
+|---|---|
+| completed orders from Seoul | `.loc`: a **condition** on named columns |
+| the first five rows and three columns | `.iloc`: **positions** |
+| to change the city of some rows | `.loc`: condition + column name |
+
+Rule of thumb: **`.iloc` to look at the data, `.loc` to ask it questions.**
+"""),
+
+    # Unit 5 ----------------------------------------------------------------
+    *unit(
+        5, "Summarising groups with `groupby()`",
+        """
+"Which city earns the most?" is a question about **groups** of rows, not
+single rows. `groupby()` puts the rows into groups, and then we summarise
+each group with one number.
+""",
+        [
+            code("""
+city_revenue = (
+    df.groupby("city")["net_total"]   # group by city, look at net_total
+    .sum()                            # one number per city
+    .sort_values(ascending=False)
+)
+city_revenue
+"""),
+            md("Notice how the number of rows **shrinks** to one per group:"),
+            code("""
+print("Rows in df:          ", len(df))
+print("Rows in city_revenue:", len(city_revenue))
+"""),
+        ],
+        """
+What is the **average** `net_total` per **category**? Which category has the
+most valuable orders on average?
+""",
+        """
+df.groupby("category")["net_total"].mean().sort_values(ascending=False)
+""",
+        """
+What is the **total quantity** sold per **product**? Show the top 5.
+""",
+        """
+df.groupby("product")["quantity"].sum().sort_values(ascending=False).head(5)
+""",
+    ),
+
+    # Unit 6 ----------------------------------------------------------------
+    *unit(
+        6, "Counting rows per group",
+        """
+Often the question is just "how many orders per group?". `.size()` counts the
+rows in each group. For a single column it gives the same numbers as
+`value_counts()`, but it fits into `groupby`, which we'll build on next
+lesson.
+""",
+        [
+            code("""
+df.groupby("status").size()
+"""),
+            md("Same numbers, different order: `value_counts()` sorts by count."),
+            code("""
+df["status"].value_counts()
+"""),
+        ],
+        """
+How many orders does each **city** have? Sort from most to fewest.
+""",
+        """
+df.groupby("city").size().sort_values(ascending=False)
+""",
+        """
+Which **category** has the **most orders**? Is it also the category with
+the most **revenue** (sum of `net_total`)? Show both.
+""",
+        """
+print(df.groupby("category").size().sort_values(ascending=False))
+print(df.groupby("category")["net_total"].sum().sort_values(ascending=False))
+# Most orders isn't the same as most money: a few expensive orders can
+# earn more than many cheap ones.
+""",
+    ),
+
+    # Combine ---------------------------------------------------------------
+    md("""
+## Putting it together
+
+> Using **only completed orders**, what is the **total revenue per city**,
+> from highest to lowest?
+
+Choose the rows with `.loc` (Unit 2), then group them (Unit 5).
+"""),
+    {"type": "code",
+     "source": "# ✍️ Your turn: write your solution here.",
+     "solution": """
+completed = df.loc[df["status"] == "completed"]
+
+completed.groupby("city")["net_total"].sum().sort_values(ascending=False)
+""".strip("\n")},
+
+    md("""
+## Summary
+
+| Unit | You can now… |
+|---|---|
+| 1 | explain labels vs positions, and renumber with `reset_index(drop=True)` |
+| 2 | choose rows and columns in one step with `.loc[rows, columns]` |
+| 3 | change only some rows with `.loc[rows, column] = value` |
+| 4 | look at parts of the table by position with `.iloc[]` |
+| 5 | summarise groups with `groupby(...)[col].sum()` / `.mean()` |
+| 6 | count rows per group with `.size()` |
+
+Next lesson: groups on **several** columns, several summaries at once, and
+bringing group results back to every row.
+"""),
+]
+
+
+if __name__ == "__main__":
+    build_pair(CELLS, "lesson3_loc_iloc_groupby")

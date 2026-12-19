@@ -7,6 +7,34 @@ Session 2 uses the cleaned result for precise selection and group-level analysis
 Audience: participants who already know basic Python and Pandas, so the pace is
 brisk and problem-focused.
 
+## Course plan
+
+| Class | Notebook | Covers |
+|---|---|---|
+| 1 | `session1_*` sections 3–10, then `session1_practice_*` as homework | inspection, filtering, cleaning text, missing values |
+| 2 | `lesson2_duplicates_types_columns_*` | duplicates, text → numbers/dates, `\|` and `~`, new columns |
+| 3 | `lesson3_loc_iloc_groupby_*` | the index, `.loc`, `.iloc`, first `groupby` |
+| 4 | `lesson4_agg_transform_*` | grouping by several columns, `.agg()`, `.transform()` |
+
+### The unit format (lessons 2–4)
+
+Each lesson is a series of small **units**, and each unit teaches **one**
+idea in three steps:
+
+1. **Example:** a short *why*, then worked code shown in full.
+2. **Instructor writes:** a similar problem the instructor codes live while
+   students type along. Blank in the participant notebook.
+3. **Your turn:** a third variation the students write themselves.
+
+Steps 2 and 3 only use what the example showed, and each step uses a
+different column or angle, so students transfer the idea instead of copying
+it. Each lesson ends with one short "putting it together" task. Sample cells
+never depend on steps 2 and 3, so the participant notebooks run from top to
+bottom even when those cells are left blank.
+
+Lessons 2–4 replace the second half of Session 1 and all of Session 2. The
+original `session1_*` and `session2_*` notebooks below are kept for reference.
+
 ## Session 1 — Exploration & Cleaning
 
 Teaching pattern used throughout: **demonstrate → participants code a similar
@@ -59,14 +87,20 @@ pandas_tutorial_q3_2026/
 │   ├── session1_practice_participant.ipynb  # practice exercise, sections 3–10
 │   ├── session1_practice_instructor.ipynb   # its solutions, with outputs
 │   ├── session2_participant.ipynb
-│   └── session2_instructor.ipynb
+│   ├── session2_instructor.ipynb
+│   ├── lesson2_duplicates_types_columns_{participant,instructor}.ipynb
+│   ├── lesson3_loc_iloc_groupby_{participant,instructor}.ipynb
+│   └── lesson4_agg_transform_{participant,instructor}.ipynb
 ├── generate_dataset.py            # regenerates data/messy_sales.csv (seeded)
 ├── generate_practice_dataset.py   # regenerates data/food_delivery_orders.csv (seeded)
 ├── make_cleaned_dataset.py        # replays session 1 -> data/cleaned_orders.csv
 ├── build_notebooks.py             # regenerates the session 1 notebooks
 ├── build_session1_practice.py     # regenerates the session 1 practice notebooks
 ├── build_session2.py              # regenerates the session 2 notebooks
-├── nb_helpers.py                  # shared notebook-building helpers
+├── build_lesson2.py               # regenerates the lesson 2 notebooks
+├── build_lesson3.py               # regenerates the lesson 3 notebooks
+├── build_lesson4.py               # regenerates the lesson 4 notebooks
+├── nb_helpers.py                  # shared notebook-building helpers (incl. unit())
 ├── requirements.txt               # pip dependencies
 ├── environment.yml                # conda dependencies
 └── README.md
@@ -133,6 +167,10 @@ python build_session2.py        # rewrites the session 2 notebooks
 
 python generate_practice_dataset.py  # rewrites data/food_delivery_orders.csv
 python build_session1_practice.py    # rewrites the session 1 practice notebooks
+
+python build_lesson2.py    # rewrites the lesson 2 notebooks
+python build_lesson3.py    # rewrites the lesson 3 notebooks
+python build_lesson4.py    # rewrites the lesson 4 notebooks
 ```
 
 Run them in that order — each step consumes the previous step's output.

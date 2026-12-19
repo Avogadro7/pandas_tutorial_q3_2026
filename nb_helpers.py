@@ -33,6 +33,37 @@ def exercise(prompt_stub, solution):
     }
 
 
+INSTRUCTOR_STUB = (
+    "# 👩‍🏫 The instructor writes this one live. Type along with them here."
+)
+STUDENT_STUB = "# ✍️ Your turn: write your solution here."
+
+
+def unit(number, title, why, example, instructor_task, instructor_solution,
+         student_task, student_solution):
+    """One small concept taught in three steps (I do -> we do -> you do).
+
+    1. Example   — `why` explains the reason, `example` is a list of md()/code()
+                   cells shown complete in both notebooks.
+    2. Instructor — a similar problem the instructor codes live. Blank in the
+                   participant notebook, solved in the instructor notebook.
+    3. Student   — a third variation the participants write themselves.
+
+    Steps 2 and 3 only use what the example showed, and they never change
+    `df` in a way later cells depend on, so the participant notebook still
+    runs top to bottom with those cells left blank.
+    """
+    return [
+        md(f"## Unit {number} — {title}\n\n**Why?** {why.strip()}"),
+        md("### 1 · Example"),
+        *example,
+        md(f"### 2 · Instructor writes\n\n{instructor_task.strip()}"),
+        exercise(INSTRUCTOR_STUB, instructor_solution),
+        md(f"### 3 · Your turn\n\n{student_task.strip()}"),
+        exercise(STUDENT_STUB, student_solution),
+    ]
+
+
 def build(cells_spec, name, instructor):
     nb = nbf.v4.new_notebook()
     cells = []
