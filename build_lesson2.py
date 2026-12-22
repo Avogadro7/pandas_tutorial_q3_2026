@@ -9,7 +9,7 @@ Finishes Session 1 (sections 11-17) in the unit format: one small concept per
 unit, taught as  example -> instructor writes -> student writes.
 """
 
-from nb_helpers import build_pair, code, md, unit
+from nb_helpers import build_pair, code, fails, md, problem, unit
 
 CELLS = [
     md("""
@@ -21,7 +21,9 @@ ready for analysis.
 
 **How every unit works**
 
-1. **Example:** we look at a worked example and *why* it's needed.
+- **What goes wrong?** We make a mistake on purpose: an error, or a number that
+  looks fine but is wrong. Red error messages here are expected!
+1. **Example:** we fix it, and see *why* the fix works.
 2. **Instructor writes:** the instructor solves a similar problem live. Type
    along.
 3. **Your turn:** you solve a third, slightly different problem yourself.
@@ -75,6 +77,18 @@ If the same order appears twice, every total we calculate later counts it
 twice. Before removing anything, we first need to *see* the duplicates.
 """,
         [
+            *problem(
+                md("""
+Your manager asks: "How many orders do we have?" Two people check, and both are sure they're right:
+"""),
+                code("""
+print("Person A counts the rows:     ", len(df))
+print("Person B counts the order IDs:", df["order_id"].nunique())
+"""),
+                md("""
+Same file, two answers. Some orders must be in there **more than once**.
+"""),
+            ),
             md("`duplicated()` marks every row that is an exact copy of an earlier row:"),
             code("""
 df.duplicated().sum()
@@ -119,6 +133,17 @@ only *share an ID* might be two real orders with a typo in the ID. Deleting
 them could lose real sales.
 """,
         [
+            *problem(
+                md("""
+We report how many units we sold:
+"""),
+                code("""
+print("Units sold:", df["quantity"].sum())
+"""),
+                md("""
+No error, and the number looks normal. But we just saw that some orders are in the file twice, so their units are **counted twice**. Remember this number.
+"""),
+            ),
             md("Remove exact copies and confirm none are left:"),
             code("""
 print("Before:", df.shape)
@@ -127,6 +152,10 @@ df = df.drop_duplicates()
 
 print("After: ", df.shape)
 print("Exact duplicates left:", df.duplicated().sum())
+"""),
+            md("Now the units sold are no longer counted twice:"),
+            code("""
+print("Units sold:", df["quantity"].sum())
 """),
             md("""
 `subset=` would remove rows that match on **some** columns only. Look at how
@@ -166,10 +195,25 @@ column as **text**. You can't add or average text, and sorting it gives the
 wrong order.
 """,
         [
-            md("Proof: sorting text puts the prices in the wrong order."),
-            code("""
+            *problem(
+                md("""
+What is our average price?
+"""),
+                fails("""
+df["unit_price"].mean()
+"""),
+                md("""
+Read the **last line** of the error: pandas can't average a *string*. The prices are text.
+
+Sorting doesn't crash. It's worse: it quietly gives the wrong answer. Are these really our most expensive orders?
+"""),
+                code("""
 df.sort_values("unit_price", ascending=False)[["product", "unit_price"]].head()
 """),
+                md("""
+Text is sorted letter by letter, so anything starting with `9` beats `1,494.84`.
+"""),
+            ),
             md("""
 Fix it in two steps:
 1. Remove the characters that aren't part of a number (`$`, `,`, spaces).
@@ -225,6 +269,18 @@ print("Average Electronics price:", electronics["unit_price"].mean())
 in December?"
 """,
         [
+            *problem(
+                md("""
+When was our latest order?
+"""),
+                code("""
+print("First order: ", df["order_date"].min())
+print("Latest order:", df["order_date"].max())
+"""),
+                md("""
+Our latest order was placed on... "not a date"? The column is **text**, so `max()` returned the last value in the alphabet.
+"""),
+            ),
             code("""
 df["order_date"].head(8)
 """),
@@ -281,10 +337,17 @@ we want rows where *at least one* condition is true, for example "orders from
 Seoul **or** Busan".
 """,
         [
-            md("`&` asks for a city that is Seoul **and** Busan at the same time, so it finds nothing:"),
-            code("""
+            *problem(
+                md("""
+Show all orders from Seoul and Busan. In English we say "and", so we write `&`:
+"""),
+                code("""
 len(df[(df["city"] == "Seoul") & (df["city"] == "Busan")])
 """),
+                md("""
+**Zero** orders, and no error. But both cities have plenty. `&` looks for *one row* whose city is Seoul **and** Busan at the same time, which is impossible.
+"""),
+            ),
             md("`|` means **or**. Keep the round brackets around each condition:"),
             code("""
 seoul_or_busan = df[(df["city"] == "Seoul") | (df["city"] == "Busan")]
@@ -330,6 +393,18 @@ condition `!=` does the same job, but for a long condition like "unusable
 row" it's much easier to write the condition once and then say "not that".
 """,
         [
+            *problem(
+                md("""
+How big is a typical order?
+"""),
+                code("""
+print("Smallest order:", df["quantity"].min(), "units")
+print("Average order: ", round(df["quantity"].mean(), 2), "units")
+"""),
+                md("""
+Someone ordered **minus 3** units? That's impossible, and rows like that pull the average down too. They have to go.
+"""),
+            ),
             md("Two ways to say \"not Seoul\". They give the same count:"),
             code("""
 print(len(df[df["city"] != "Seoul"]))
@@ -349,6 +424,11 @@ is_unusable = (
 print("Before:", len(df))
 df = df[~is_unusable]
 print("After: ", len(df))
+"""),
+            md("The impossible order is gone, and the average is right:"),
+            code("""
+print("Smallest order:", df["quantity"].min(), "units")
+print("Average order: ", round(df["quantity"].mean(), 2), "units")
 """),
         ],
         """
@@ -384,12 +464,26 @@ The questions we actually care about ("how much did we earn?", "which month
 is busiest?") aren't columns yet. We build them from the columns we have.
 """,
         [
+            *problem(
+                md("""
+What is our total revenue? There's a price column, so let's add it up:
+"""),
+                code("""
+print("Revenue:", round(df["unit_price"].sum()))
+"""),
+                md("""
+It looks believable, but it's wrong. An order of 10 laptops is counted as **one** laptop, and discounts are ignored.
+"""),
+            ),
             md("Arithmetic on columns works row by row:"),
             code("""
 df["gross_total"] = df["quantity"] * df["unit_price"]
 df["net_total"] = df["gross_total"] * (1 - df["discount"])
 
 df[["quantity", "unit_price", "discount", "gross_total", "net_total"]].head()
+"""),
+            code("""
+print("Real revenue:", round(df["net_total"].sum()))
 """),
             md("Real dates have parts we can pull out with `.dt`:"),
             code("""

@@ -9,7 +9,7 @@ Second half of Session 2 in the unit format: one small concept per unit,
 taught as  example -> instructor writes -> student writes.
 """
 
-from nb_helpers import build_pair, code, md, unit
+from nb_helpers import build_pair, code, fails, md, problem, unit
 
 CELLS = [
     md("""
@@ -23,7 +23,9 @@ groups. Today we go one step further:
 
 **How every unit works**
 
-1. **Example:** a worked example and *why* it's needed.
+- **What goes wrong?** We make a mistake on purpose: an error, or a number that
+  looks fine but is wrong. Red error messages here are expected!
+1. **Example:** we fix it, and see *why* the fix works.
 2. **Instructor writes:** the instructor solves a similar problem live. Type
    along.
 3. **Your turn:** you solve a third, slightly different problem yourself.
@@ -57,6 +59,17 @@ Busan mostly Books. Grouping by **two** columns makes one group for every
 combination.
 """,
         [
+            *problem(
+                md("""
+Revenue per city **and** category. Let's give `groupby` both names:
+"""),
+                fails("""
+df.groupby("city", "category")["net_total"].sum()
+"""),
+                md("""
+The message is confusing, but the cause is small: `groupby` expects **one** thing to group by. Two columns must be packed into one **list**.
+"""),
+            ),
             md("Pass a **list** of columns to `groupby()`:"),
             code("""
 df.groupby(["city", "category"])["net_total"].sum()
@@ -99,6 +112,17 @@ much money, the average… `.agg()` calculates several summaries in one go and
 lets you **name** each column.
 """,
         [
+            *problem(
+                md("""
+Which city has the best customers? Compare the average order:
+"""),
+                code("""
+df.groupby("city")["net_total"].mean().sort_values(ascending=False)
+"""),
+                md("""
+The winner is **"Unknown"**, which isn't even a city! How many orders is that average based on? Is it a lot of money in total? One number can't tell us. We need several, side by side.
+"""),
+            ),
             md("Each line reads: `new_column_name=(\"column\", \"what to calculate\")`"),
             code("""
 category_summary = (
@@ -158,6 +182,20 @@ average. `.transform()` does the same calculation but returns one value **per
 original row**.
 """,
         [
+            *problem(
+                md("""
+Put each city's average next to every order. We know how to get the averages, so let's store them in a column (in a copy, to keep `df` safe):
+"""),
+                code("""
+test = df.copy()
+test["city_avg"] = test.groupby("city")["net_total"].mean()
+
+test[["order_id", "city", "net_total", "city_avg"]].head()
+"""),
+                md("""
+Every value is **NaN**. The averages are labelled `Busan`, `Daegu`…, but our rows are labelled 0, 1, 2… Pandas matches by **label** (Lesson 3, Unit 1), and nothing matches.
+"""),
+            ),
             code("""
 df["city_avg"] = df.groupby("city")["net_total"].transform("mean")
 
@@ -204,6 +242,20 @@ its group's number (Unit 3), we can compare each order with **its own
 group** using a normal `.loc` filter.
 """,
         [
+            *problem(
+                md("""
+Find the "big" orders in each category: everything above the average order.
+"""),
+                code("""
+overall_avg = df["net_total"].mean()
+print("Average order:", round(overall_avg))
+
+df[df["net_total"] > overall_avg]["category"].value_counts()
+"""),
+                md("""
+**Books is missing**, and Clothing has a single order. Is there no big book order? There is, but we compared books with laptops. That isn't fair.
+"""),
+            ),
             md("Orders that are above their **city's** average (`city_avg` comes from Unit 3):"),
             code("""
 above_city_avg = df.loc[
@@ -249,6 +301,20 @@ They calculate the same numbers. The difference is the **shape** of the
 answer, and that decides which one you need.
 """,
         [
+            *problem(
+                md("""
+Total revenue: calculate it per city, then add the cities up.
+"""),
+                code("""
+city_total = df.groupby("city")["net_total"].transform("sum")
+
+print("Sum of the city totals:", round(city_total.sum()))
+print("Real revenue:          ", round(df["net_total"].sum()))
+"""),
+                md("""
+16 million instead of 357 thousand! `transform` repeats a city's total on **every order**, so we added Seoul's total 52 times.
+"""),
+            ),
             code("""
 aggregated = df.groupby("city")["net_total"].mean()
 transformed = df.groupby("city")["net_total"].transform("mean")

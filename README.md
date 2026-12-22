@@ -23,9 +23,10 @@ text, missing values and duplicates, so use it any time after Lesson 2, Unit 2.
 ### The unit format (lessons 2–4)
 
 Each lesson is a series of small **units**, and each unit teaches **one**
-idea in three steps:
+idea. It opens with **What goes wrong?**, a deliberate mistake that gives a real
+error or a believable wrong number, and then has three steps:
 
-1. **Example:** a short *why*, then worked code shown in full.
+1. **Example:** the fix, with the reasoning and code shown in full.
 2. **Instructor writes:** a similar problem the instructor codes live while
    students type along. Blank in the participant notebook.
 3. **Your turn:** a third variation the students write themselves.
@@ -34,7 +35,8 @@ Steps 2 and 3 only use what the example showed, and each step uses a
 different column or angle, so students transfer the idea instead of copying
 it. Each lesson ends with one short "putting it together" task. Sample cells
 never depend on steps 2 and 3, so the participant notebooks run from top to
-bottom even when those cells are left blank.
+bottom even when those cells are left blank. Cells that are meant to
+fail are tagged `raises-exception`, so "Run All" continues past them.
 
 Lessons 2–4 replace the second half of Session 1 and all of Session 2. The
 original `session1_*` and `session2_*` notebooks below are kept for reference.

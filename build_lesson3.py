@@ -9,7 +9,7 @@ First half of Session 2 in the unit format: one small concept per unit,
 taught as  example -> instructor writes -> student writes.
 """
 
-from nb_helpers import build_pair, code, md, unit
+from nb_helpers import build_pair, code, fails, md, problem, unit
 
 CELLS = [
     md("""
@@ -20,7 +20,9 @@ One row is still **one order**.
 
 **How every unit works**
 
-1. **Example:** a worked example and *why* it's needed.
+- **What goes wrong?** We make a mistake on purpose: an error, or a number that
+  looks fine but is wrong. Red error messages here are expected!
+1. **Example:** we fix it, and see *why* the fix works.
 2. **Instructor writes:** the instructor solves a similar problem live. Type
    along.
 3. **Your turn:** you solve a third, slightly different problem yourself.
@@ -60,36 +62,41 @@ each row. Right after loading, label and position are the same (0, 1, 2…).
 After a filter they stop matching. The next units depend on this difference.
 """,
         [
+            *problem(
+                md("""
+Take the Seoul orders and ask for the first one, row 0. (`.loc[0]` means "give
+me row 0". We'll learn it properly in the next unit.)
+"""),
+                code("""
+seoul = df[df["city"] == "Seoul"]
+print("Seoul orders:", len(seoul))
+"""),
+                fails("""
+seoul.loc[0]
+"""),
+                md("""
+`KeyError: 0` means "there is no row called 0". But there are 52 Seoul orders! How can the first one not exist?
+"""),
+            ),
+            md("Look at the index of the full table. The labels run from 0 to 251 with no gaps:"),
             code("""
 df.index
 """),
-            md("Filter the Seoul orders and look at the labels on the left. They are **not** 0, 1, 2…"),
+            md("Now look at the labels on the left of `seoul`. They are **not** 0, 1, 2…"),
             code("""
-seoul = df[df["city"] == "Seoul"]
 seoul.head()
 """),
             md("""
-Each row kept its **original label**. The first Seoul row is at *position* 0
-of `seoul`, but its *label* is still the one it had in `df`.
+Each row kept its **original label** from `df`. The first Seoul row is at
+*position* 0, but its *label* is 1. No row is labelled 0, so asking for 0
+failed.
 
-**Why does that matter?** Because asking for "row 0" can now fail. There is no
-row *labelled* 0 in `seoul`:
-"""),
-            code("""
-print("Is there a row labelled 0?", 0 in seoul.index)
-"""),
-            md("""
-So `seoul.loc[0]` would crash with a `KeyError`, even though `seoul` clearly
-has a first row. (`.loc` looks rows up by label. It's the next unit.)
-
-`reset_index(drop=True)` fixes this by giving fresh labels 0, 1, 2…
-(`drop=True` throws the old labels away instead of keeping them as a column):
+`reset_index(drop=True)` gives fresh labels 0, 1, 2… (`drop=True` throws the
+old labels away instead of keeping them as a column). Now the same line works:
 """),
             code("""
 seoul = seoul.reset_index(drop=True)
-
-print("Is there a row labelled 0?", 0 in seoul.index)
-seoul.head()
+seoul.loc[0]
 """),
             md("""
 **So when should I reset?**
@@ -144,6 +151,17 @@ df.loc[rows, columns]
 ```
 """,
         [
+            *problem(
+                md("""
+We want completed orders, but only two columns. Let's put both inside `df[...]`:
+"""),
+                fails("""
+df[df["status"] == "completed", ["order_id", "city"]]
+"""),
+                md("""
+A long, scary error, but the reason is simple: `df[...]` accepts **one** thing, either a condition or columns. We gave it both.
+"""),
+            ),
             md("Rows by a condition, columns by name:"),
             code("""
 completed = df.loc[
@@ -184,17 +202,24 @@ df.loc[
         3, "Changing values with `.loc[]`",
         """
 To change only *some* rows, we need to say which rows **and** which column in
-one step. The tempting way doesn't work:
-
-```python
-df[df["city"] == "Unknown"]["city"] = "Not recorded"   # ❌ changes a copy
-```
-
-The filter makes a **copy**, the copy gets changed, and `df` stays the same.
-`.loc[rows, column] = value` changes `df` itself.
+one step.
 """,
         [
-            md("Give every order a size label. Start everyone as `\"small\"`, then change only the big ones:"),
+            *problem(
+                md("""
+Rename the city `"Unknown"` to `"Not recorded"`:
+"""),
+                code("""
+df[df["city"] == "Unknown"]["city"] = "Not recorded"
+
+print("Not recorded:", (df["city"] == "Not recorded").sum())
+print("Unknown:     ", (df["city"] == "Unknown").sum())
+"""),
+                md("""
+We may get a warning, but the code ran, and **nothing changed**. The filter made a **copy**, we changed the copy, and `df` stayed the same.
+"""),
+            ),
+            md("`.loc[rows, column] = value` changes `df` itself, not a copy.\n\nGive every order a size label. Start everyone as `\"small\"`, then change only the big ones:"),
             code("""
 df["order_size"] = "small"
 df.loc[df["net_total"] > 500, "order_size"] = "large"
@@ -240,7 +265,30 @@ Same slicing rules as Python lists: counting starts at 0, and the end is
 **not included**.
 """,
         [
-            md("First 5 rows, first 4 columns (positions 0–4 and 0–3):"),
+            *problem(
+                md("""
+What is our biggest order? Sort from high to low and take row 0:
+"""),
+                code("""
+top = df.sort_values("net_total", ascending=False)
+
+top.loc[0]["net_total"]
+"""),
+                md("""
+No error. But look at the table:
+"""),
+                code("""
+top[["order_id", "product", "net_total"]].head(3)
+"""),
+                md("""
+The biggest order is over 13,000! `.loc[0]` found the row **labelled** 0, which is now somewhere in the middle. We wanted the row at the **top**.
+"""),
+            ),
+            md("`.iloc[0]` always means \"the row at the top\", whatever its label is:"),
+            code("""
+top.iloc[0]["net_total"]
+"""),
+            md("It also takes slices. First 5 rows, first 4 columns (positions 0–4 and 0–3):"),
             code("""
 df.iloc[:5, :4]
 """),
@@ -292,6 +340,18 @@ single rows. `groupby()` puts the rows into groups, and then we summarise
 each group with one number.
 """,
         [
+            *problem(
+                md("""
+Revenue per city, one city at a time:
+"""),
+                code("""
+print("Seoul:", df[df["city"] == "Seoul"]["net_total"].sum())
+print("Busan:", df[df["city"] == "Bussan"]["net_total"].sum())
+"""),
+                md("""
+Busan sold **nothing**? Look closely: there's a typo, `"Bussan"`. No row matches, so the sum is 0, with no error. Typing every city by hand is slow and easy to get wrong.
+"""),
+            ),
             code("""
 city_revenue = (
     df.groupby("city")["net_total"]   # group by city, look at net_total
@@ -331,6 +391,17 @@ rows in each group. For a single column it gives the same numbers as
 lesson.
 """,
         [
+            *problem(
+                md("""
+How many orders per status? We know `groupby` and `sum`, so:
+"""),
+                code("""
+df.groupby("status")["order_id"].sum()
+"""),
+                md("""
+Over 100,000 completed orders, in a table with 252 rows? We **added up the ID numbers** instead of counting the rows.
+"""),
+            ),
             code("""
 df.groupby("status").size()
 """),

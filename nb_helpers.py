@@ -33,6 +33,18 @@ def exercise(prompt_stub, solution):
     }
 
 
+def fails(source):
+    """A code cell that is *meant* to raise an error. The tag lets
+    "Run All" and nbconvert carry on past it."""
+    return {**code(source), "tags": ["raises-exception"]}
+
+
+def problem(*cells):
+    """The "What goes wrong?" step that opens a unit: a real error or a
+    believable wrong number that the unit then fixes. Must not change `df`."""
+    return [md("### What goes wrong?"), *cells, md("### 1 · Example: the fix")]
+
+
 INSTRUCTOR_STUB = (
     "# 👩‍🏫 The instructor writes this one live. Type along with them here."
 )
@@ -43,8 +55,10 @@ def unit(number, title, why, example, instructor_task, instructor_solution,
          student_task, student_solution):
     """One small concept taught in three steps (I do -> we do -> you do).
 
-    1. Example   — `why` explains the reason, `example` is a list of md()/code()
-                   cells shown complete in both notebooks.
+    0. Problem   — `example` starts with *problem(...): a mistake that gives a
+                   real error or a wrong number, so students see the need.
+    1. Example   — the rest of `example`: md()/code() cells that fix it, shown
+                   complete in both notebooks.
     2. Instructor — a similar problem the instructor codes live. Blank in the
                    participant notebook, solved in the instructor notebook.
     3. Student   — a third variation the participants write themselves.
@@ -55,7 +69,6 @@ def unit(number, title, why, example, instructor_task, instructor_solution,
     """
     return [
         md(f"## Unit {number} — {title}\n\n**Why?** {why.strip()}"),
-        md("### 1 · Example"),
         *example,
         md(f"### 2 · Instructor writes\n\n{instructor_task.strip()}"),
         exercise(INSTRUCTOR_STUB, instructor_solution),
@@ -73,7 +86,10 @@ def build(cells_spec, name, instructor):
         else:
             is_exercise = bool(c.get("solution"))
             src = c["solution"] if (is_exercise and instructor) else c["source"]
-            cells.append(nbf.v4.new_code_cell(src))
+            cell = nbf.v4.new_code_cell(src)
+            if c.get("tags"):
+                cell["metadata"]["tags"] = c["tags"]
+            cells.append(cell)
     nb["cells"] = cells
     nb["metadata"] = {
         "kernelspec": {
