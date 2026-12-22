@@ -70,14 +70,36 @@ seoul.head()
 """),
             md("""
 Each row kept its **original label**. The first Seoul row is at *position* 0
-of `seoul`, but its *label* is whatever it was in `df`.
+of `seoul`, but its *label* is still the one it had in `df`.
 
-`reset_index(drop=True)` gives fresh labels 0, 1, 2… (`drop=True` throws the
-old labels away instead of keeping them as a column):
+**Why does that matter?** Because asking for "row 0" can now fail. There is no
+row *labelled* 0 in `seoul`:
+"""),
+            code("""
+print("Is there a row labelled 0?", 0 in seoul.index)
+"""),
+            md("""
+So `seoul.loc[0]` would crash with a `KeyError`, even though `seoul` clearly
+has a first row. (`.loc` looks rows up by label. It's the next unit.)
+
+`reset_index(drop=True)` fixes this by giving fresh labels 0, 1, 2…
+(`drop=True` throws the old labels away instead of keeping them as a column):
 """),
             code("""
 seoul = seoul.reset_index(drop=True)
+
+print("Is there a row labelled 0?", 0 in seoul.index)
 seoul.head()
+"""),
+            md("""
+**So when should I reset?**
+
+| Situation | Reset? | Reason |
+|---|---|---|
+| You filtered or removed rows, and will keep working with the result as its **own table** | ✅ Yes | labels have gaps, so "row 0" may not exist |
+| You sorted, and want the row numbers to show the **new order** (a top 5) | ✅ Yes | labels still show the old order |
+| You're only **looking** at a filtered result | ❌ No need | nothing uses the labels |
+| You want to find the same rows in the **original `df`** later | ❌ No | the old label is the link back to `df` |
 """),
         ],
         """
@@ -95,12 +117,17 @@ print("First label after: ", busan.index[0])
 Filter the **cancelled** orders into `cancelled`. How many rows does it have,
 and what is the **largest label** in its index (`.index.max()`)? Why is the
 largest label bigger than the number of rows?
+
+Then decide: you want to look these same orders up in `df` later. Should you
+reset the index? Answer in a comment.
 """,
         """
 cancelled = df[df["status"] == "cancelled"]
 print("Rows:", len(cancelled))
 print("Largest label:", cancelled.index.max())
 # The labels come from df. We kept only some rows, so the labels have gaps.
+
+# Don't reset: the old labels tell us which rows of df these orders are.
 """,
     ),
 
@@ -352,7 +379,7 @@ completed.groupby("city")["net_total"].sum().sort_values(ascending=False)
 
 | Unit | You can now… |
 |---|---|
-| 1 | explain labels vs positions, and renumber with `reset_index(drop=True)` |
+| 1 | explain labels vs positions, and know when (and when not) to use `reset_index(drop=True)` |
 | 2 | choose rows and columns in one step with `.loc[rows, columns]` |
 | 3 | change only some rows with `.loc[rows, column] = value` |
 | 4 | look at parts of the table by position with `.iloc[]` |
