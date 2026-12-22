@@ -1,0 +1,90 @@
+booking_id,customer_name,city,genre,tickets,ticket_total,snacks,status
+706,Zarina Karimov,Bukhara,Drama,4,200000,35000,paid
+766,Sardor Yusupova,,Action,2,100000,,Paid
+747,aziz ergasheva,Tashkent,Action,5,200000,20000,Paid
+776,madina yusupova,Samarkand ,Drama,1,60000,50000,PAID 
+758,Kamola Karimov,Tashkent,Comedy,1,50000,45000,Paid
+760,Timur Karimov,Samarkand,Action,1,50000,30000,PAID 
+763,jasur ergasheva,samarkand,Comedy,4,200000,25000,paid
+756,Jasur Nazarova,Tashkent,Action,1,40000,,Paid
+750, Sardor Saidov ,,Animation,1,40000,45000,paid
+714,Madina Yusupova,TASHKENT,Drama,1,50000,,cancelled
+768,Kamola Saidov,,Drama,1,40000,50000,cancelled
+735,jasur saidov,tashkent,Animation,3,120000,20000,PAID 
+740,Aziz Karimov,Tashkent,Animation,4,200000,,paid
+756,Jasur Nazarova,Tashkent,Action,1,40000,,Paid
+751,Timur Saidov,tashkent,Animation,2,100000,35000,paid
+733,Timur Aliev,tashkent,Comedy,5,200000,,Cancelled
+716,Timur Aliev,,Action,5,200000,,paid
+779,Malika Aliev,TASHKENT,Comedy,1,50000,60000,canceled
+773,Sardor Saidov,samarkand,Comedy,1,40000,35000,PAID 
+708,Aziz Aliev, Tashkent ,Animation,1,40000,45000,Paid
+734,Sardor Yusupova,TASHKENT,Action,4,160000,15000,Paid
+732,Kamola Ergasheva,samarkand,Drama,2,120000,10000,Paid
+724, Timur Nazarova , bukhara,Animation,4,240000,45000,Paid
+770,kamola yusupova,tashkent,Drama,1,60000,15000,paid
+716,Timur Aliev,,Action,4,160000,,paid
+774,Aziz Yusupova,samarkand,Comedy,1,50000,25000,paid
+749,Timur Saidov,tashkent,Drama,5,200000,10000,cancelled
+767,Timur Ergasheva, bukhara,Action,4,160000,,Paid
+748,Jasur Saidov,Samarkand,Animation,5,200000,10000,PAID 
+752,Madina Yusupova, Tashkent ,Drama,5,250000,,paid
+727,kamola saidov, bukhara,Comedy,4,200000,25000,Paid
+701,Jasur Yusupova,,Action,2,120000,25000,Paid
+741,Malika Ergasheva,Samarkand,Action,4,200000,,PAID 
+711,aziz yusupova,Samarkand ,Drama,3,150000,60000,cancelled
+759,timur aliev,,Comedy,4,200000,60000,Paid
+705, Malika Karimov ,,Animation,5,300000,50000,canceled
+745,zarina yusupova,TASHKENT,Action,2,120000,,Paid
+757,Timur Ergasheva,tashkent,Animation,5,200000,,cancelled
+769, Madina Ergasheva ,Samarkand,Animation,3,150000,55000,paid
+738,Zarina Nazarova,Samarkand ,Action,4,240000,,Cancelled
+754,kamola ergasheva,BUKHARA,Animation,1,40000,45000,paid
+725,zarina nazarova,Bukhara,Action,3,150000,,PAID 
+709,madina ergasheva, bukhara,Comedy,5,200000,60000,paid
+745,zarina yusupova,TASHKENT,Action,2,120000,,Paid
+727,kamola saidov, bukhara,Comedy,5,250000,25000,Paid
+722,Madina Aliev,samarkand,Animation,4,160000,25000,paid
+762,Timur Aliev,Tashkent,Animation,5,300000,20000,Paid
+713,Jasur Aliev, Tashkent ,Animation,5,300000,40000,cancelled
+764, Aziz Karimov ,Samarkand,Animation,1,40000,20000,Paid
+771,Madina Saidov,Samarkand ,Animation,4,200000,,paid
+736,Zarina Nazarova, bukhara,Action,1,60000,35000,cancelled
+765,malika saidov,,Animation,2,80000,55000,PAID 
+775,Aziz Saidov,,Drama,2,100000,15000,paid
+718,Jasur Aliev, Tashkent ,Animation,4,200000,20000,paid
+746,jasur karimov,Samarkand,Action,5,250000,,Paid
+780,aziz yusupova,Samarkand,Animation,4,200000,,paid
+702,sardor aliev,tashkent,Drama,3,150000,,PAID 
+753,Timur Saidov, Tashkent ,Comedy,1,40000,,paid
+710, Timur Saidov ,Tashkent,Animation,4,200000,,PAID 
+723,Jasur Nazarova,samarkand,Comedy,2,120000,,Cancelled
+703,Sardor Nazarova,TASHKENT,Animation,5,300000,60000,paid
+744,zarina karimov,tashkent,Drama,1,40000,,Cancelled
+768,Kamola Saidov,,Drama,1,40000,50000,cancelled
+765,malika saidov,,Animation,2,80000,55000,PAID 
+761,Sardor Saidov,tashkent,Drama,2,100000,55000,PAID 
+712,Zarina Ergasheva,Tashkent,Action,3,180000,15000,PAID 
+731,Aziz Nazarova, bukhara,Animation,3,150000,,Cancelled
+777, Zarina Saidov ,Tashkent,Drama,1,40000,10000,paid
+778,Zarina Yusupova,tashkent,Action,3,180000,,PAID 
+728,timur saidov,BUKHARA,Animation,3,120000,45000,PAID 
+721,Madina Saidov,tashkent,Action,3,180000,60000,Paid
+737,madina ergasheva,Samarkand,Action,1,50000,45000,PAID 
+779,Malika Aliev,TASHKENT,Comedy,1,50000,60000,canceled
+704,Malika Nazarova,Samarkand ,Action,4,240000,10000,canceled
+720,madina saidov, Tashkent ,Animation,4,240000,15000,Paid
+739,malika nazarova, bukhara,Animation,2,120000,,PAID 
+729,Malika Ergasheva,Samarkand,Comedy,5,300000,,PAID 
+778,Zarina Yusupova,tashkent,Action,3,180000,,PAID 
+743, Aziz Aliev ,tashkent,Animation,3,150000,30000,Paid
+742,Kamola Karimov,TASHKENT,Animation,3,180000,50000,Paid
+764, Aziz Karimov ,Samarkand,Animation,2,80000,20000,Paid
+755,Jasur Ergasheva,TASHKENT,Animation,2,80000,,canceled
+715,Madina Saidov,Samarkand ,Drama,5,250000,55000,cancelled
+707,Timur Nazarova,samarkand,Animation,1,50000,,canceled
+726,jasur ergasheva,Samarkand,Animation,2,100000,20000,Cancelled
+772,malika aliev,samarkand,Comedy,1,60000,10000,PAID 
+719,Kamola Ergasheva, Tashkent ,Action,1,40000,10000,cancelled
+730,Sardor Aliev,samarkand,Comedy,4,160000,,PAID 
+717,Madina Saidov,Samarkand,Drama,2,80000,10000,paid
