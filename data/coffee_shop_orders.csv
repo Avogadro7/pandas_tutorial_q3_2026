@@ -1,0 +1,151 @@
+order_id,branch,till,time_of_day,drink,cups,total,status
+1001,Chilonzor,C1,evening,Green Tea,4,40000,paid
+1002,Chilonzor,C1,evening,Latte,2,50000,paid
+1003,Yunusobod,Y1,evening,Hot Chocolate,3,84000,paid
+1004,Sergeli,S2,evening,Latte,7,175000,refunded
+1005,Yunusobod,Y2,morning,Green Tea,2,20000,refunded
+1006,Sergeli,S2,afternoon,Espresso,1,15000,paid
+1007,Yunusobod,Y1,morning,Green Tea,3,30000,paid
+1008,Sergeli,S2,evening,Hot Chocolate,9,252000,refunded
+1009,Yunusobod,Y2,evening,Green Tea,2,20000,paid
+1010,Yunusobod,Y1,morning,Latte,5,125000,paid
+1011,Yunusobod,Y1,evening,Hot Chocolate,2,56000,paid
+1012,Chilonzor,C2,afternoon,Latte,1,25000,paid
+1013,Chilonzor,C1,morning,Cappuccino,1,24000,refunded
+1014,Yunusobod,Y1,afternoon,Espresso,3,45000,paid
+1015,Yunusobod,Y1,morning,Green Tea,2,20000,refunded
+1016,Sergeli,S2,evening,Latte,1,25000,paid
+1017,Sergeli,S2,evening,Latte,9,225000,refunded
+1018,Yunusobod,Y2,morning,Green Tea,4,40000,paid
+1019,Sergeli,S1,afternoon,Green Tea,1,10000,refunded
+1020,Yunusobod,Y1,afternoon,Green Tea,3,30000,paid
+1021,Yunusobod,Y1,morning,Latte,1,25000,paid
+1022,Yunusobod,Y2,afternoon,Green Tea,4,40000,paid
+1023,Chilonzor,C1,afternoon,Cappuccino,2,48000,paid
+1024,Chilonzor,C1,afternoon,Green Tea,1,10000,refunded
+1025,Sergeli,S1,morning,Green Tea,2,20000,paid
+1026,Chilonzor,C1,morning,Hot Chocolate,1,28000,paid
+1027,Sergeli,S2,evening,Hot Chocolate,8,224000,refunded
+1028,Yunusobod,Y2,afternoon,Cappuccino,1,24000,paid
+1029,Yunusobod,Y2,morning,Cappuccino,3,72000,paid
+1030,Chilonzor,C1,evening,Hot Chocolate,2,56000,paid
+1031,Chilonzor,C1,morning,Espresso,1,15000,paid
+1032,Sergeli,S1,afternoon,Green Tea,1,10000,paid
+1033,Sergeli,S1,afternoon,Green Tea,3,30000,paid
+1034,Yunusobod,Y2,afternoon,Hot Chocolate,3,84000,paid
+1035,Yunusobod,Y1,afternoon,Espresso,2,30000,refunded
+1036,Sergeli,S1,morning,Espresso,1,15000,paid
+1037,Yunusobod,Y1,afternoon,Hot Chocolate,3,84000,paid
+1038,Sergeli,S2,morning,Green Tea,1,10000,paid
+1039,Yunusobod,Y2,evening,Cappuccino,2,48000,paid
+1040,Chilonzor,C2,morning,Cappuccino,2,48000,paid
+1041,Yunusobod,Y2,evening,Espresso,1,15000,paid
+1042,Yunusobod,Y1,evening,Espresso,1,15000,refunded
+1043,Sergeli,S2,evening,Latte,2,50000,paid
+1044,Yunusobod,Y1,evening,Espresso,2,30000,refunded
+1045,Yunusobod,Y2,morning,Cappuccino,2,48000,paid
+1046,Chilonzor,C2,morning,Green Tea,5,50000,paid
+1047,Chilonzor,C2,afternoon,Green Tea,5,50000,paid
+1048,Sergeli,S2,evening,Hot Chocolate,7,196000,refunded
+1049,Chilonzor,C1,evening,Espresso,2,30000,paid
+1050,Chilonzor,C2,morning,Hot Chocolate,4,112000,paid
+1051,Chilonzor,C2,afternoon,Green Tea,5,50000,paid
+1052,Chilonzor,C2,evening,Hot Chocolate,2,56000,paid
+1053,Yunusobod,Y1,afternoon,Espresso,1,15000,refunded
+1054,Yunusobod,Y1,afternoon,Latte,2,50000,paid
+1055,Yunusobod,Y2,afternoon,Hot Chocolate,4,112000,paid
+1056,Yunusobod,Y1,afternoon,Green Tea,4,40000,paid
+1057,Chilonzor,C1,morning,Cappuccino,5,120000,refunded
+1058,Yunusobod,Y2,afternoon,Hot Chocolate,3,84000,paid
+1059,Sergeli,S1,afternoon,Cappuccino,1,24000,paid
+1060,Chilonzor,C1,afternoon,Espresso,5,75000,paid
+1061,Chilonzor,C1,evening,Green Tea,5,50000,paid
+1062,Chilonzor,C2,morning,Espresso,3,45000,paid
+1063,Yunusobod,Y1,evening,Latte,3,75000,paid
+1064,Sergeli,S2,afternoon,Green Tea,1,10000,paid
+1065,Chilonzor,C1,evening,Espresso,5,75000,paid
+1066,Yunusobod,Y2,evening,Espresso,3,45000,paid
+1067,Yunusobod,Y1,evening,Latte,3,75000,paid
+1068,Sergeli,S2,afternoon,Latte,3,75000,paid
+1069,Yunusobod,Y1,evening,Espresso,1,15000,refunded
+1070,Sergeli,S2,evening,Cappuccino,5,120000,paid
+1071,Yunusobod,Y1,evening,Latte,1,25000,paid
+1072,Yunusobod,Y2,afternoon,Green Tea,3,30000,refunded
+1073,Chilonzor,C2,evening,Espresso,5,75000,paid
+1074,Sergeli,S2,afternoon,Latte,4,100000,paid
+1075,Yunusobod,Y1,morning,Espresso,2,30000,refunded
+1076,Sergeli,S1,morning,Cappuccino,1,24000,paid
+1077,Chilonzor,C1,morning,Latte,1,25000,refunded
+1078,Yunusobod,Y2,evening,Cappuccino,3,72000,paid
+1079,Chilonzor,C2,morning,Latte,3,75000,paid
+1080,Yunusobod,Y2,morning,Latte,2,50000,paid
+1081,Yunusobod,Y1,afternoon,Green Tea,1,10000,refunded
+1082,Yunusobod,Y2,morning,Espresso,1,15000,paid
+1083,Sergeli,S1,morning,Latte,3,75000,paid
+1084,Yunusobod,Y1,evening,Cappuccino,2,48000,paid
+1085,Chilonzor,C2,evening,Hot Chocolate,4,112000,paid
+1086,Chilonzor,C2,evening,Green Tea,3,30000,paid
+1087,Sergeli,S2,morning,Green Tea,3,30000,paid
+1088,Chilonzor,C1,afternoon,Espresso,2,30000,paid
+1089,Sergeli,S1,morning,Hot Chocolate,2,56000,paid
+1090,Yunusobod,Y2,evening,Hot Chocolate,2,56000,paid
+1091,Chilonzor,C1,evening,Hot Chocolate,1,28000,paid
+1092,Yunusobod,Y1,afternoon,Espresso,2,30000,refunded
+1093,Chilonzor,C1,afternoon,Cappuccino,5,120000,paid
+1094,Yunusobod,Y2,evening,Hot Chocolate,3,84000,paid
+1095,Yunusobod,Y2,morning,Cappuccino,4,96000,paid
+1096,Chilonzor,C1,evening,Latte,3,75000,paid
+1097,Chilonzor,C2,evening,Green Tea,2,20000,paid
+1098,Sergeli,S2,morning,Hot Chocolate,1,28000,paid
+1099,Yunusobod,Y2,morning,Espresso,5,75000,paid
+1100,Sergeli,S1,morning,Green Tea,4,40000,paid
+1101,Chilonzor,C2,morning,Green Tea,2,20000,paid
+1102,Chilonzor,C2,morning,Green Tea,5,50000,paid
+1103,Yunusobod,Y1,afternoon,Cappuccino,3,72000,paid
+1104,Sergeli,S1,morning,Latte,2,50000,paid
+1105,Chilonzor,C2,afternoon,Green Tea,3,30000,refunded
+1106,Yunusobod,Y2,afternoon,Cappuccino,2,48000,paid
+1107,Yunusobod,Y2,afternoon,Hot Chocolate,5,140000,paid
+1108,Sergeli,S1,morning,Espresso,1,15000,paid
+1109,Yunusobod,Y1,evening,Espresso,1,15000,refunded
+1110,Yunusobod,Y1,afternoon,Latte,1,25000,paid
+1111,Yunusobod,Y2,evening,Cappuccino,5,120000,paid
+1112,Chilonzor,C2,afternoon,Green Tea,1,10000,paid
+1113,Chilonzor,C2,evening,Latte,4,100000,paid
+1114,Chilonzor,C2,morning,Cappuccino,20,480000,paid
+1115,Yunusobod,Y2,evening,Hot Chocolate,3,84000,paid
+1116,Chilonzor,C2,evening,Hot Chocolate,1,28000,paid
+1117,Yunusobod,Y1,morning,Green Tea,2,20000,paid
+1118,Yunusobod,Y1,morning,Green Tea,1,10000,refunded
+1119,Sergeli,S1,afternoon,Green Tea,4,40000,paid
+1120,Chilonzor,C2,evening,Hot Chocolate,1,28000,paid
+1121,Sergeli,S2,evening,Espresso,4,60000,paid
+1122,Chilonzor,C1,afternoon,Hot Chocolate,5,140000,paid
+1123,Yunusobod,Y1,afternoon,Cappuccino,4,96000,paid
+1124,Yunusobod,Y2,afternoon,Hot Chocolate,3,84000,refunded
+1125,Sergeli,S2,morning,Cappuccino,5,120000,paid
+1126,Sergeli,S1,morning,Cappuccino,2,48000,refunded
+1127,Yunusobod,Y1,evening,Espresso,2,30000,paid
+1128,Chilonzor,C1,afternoon,Espresso,3,45000,paid
+1129,Chilonzor,C1,evening,Latte,3,75000,paid
+1130,Chilonzor,C1,morning,Espresso,2,30000,paid
+1131,Yunusobod,Y2,morning,Cappuccino,4,96000,paid
+1132,Sergeli,S2,evening,Green Tea,3,30000,paid
+1133,Yunusobod,Y2,morning,Latte,3,75000,paid
+1134,Sergeli,S1,afternoon,Hot Chocolate,1,28000,paid
+1135,Sergeli,S2,evening,Cappuccino,5,120000,paid
+1136,Yunusobod,Y1,evening,Latte,5,125000,paid
+1137,Yunusobod,Y2,afternoon,Cappuccino,5,120000,paid
+1138,Sergeli,S2,afternoon,Hot Chocolate,3,84000,paid
+1139,Chilonzor,C2,morning,Latte,5,125000,paid
+1140,Sergeli,S2,evening,Hot Chocolate,10,280000,refunded
+1141,Sergeli,S2,morning,Espresso,2,30000,paid
+1142,Yunusobod,Y1,afternoon,Green Tea,4,40000,paid
+1143,Yunusobod,Y1,morning,Cappuccino,3,72000,paid
+1144,Yunusobod,Y1,morning,Cappuccino,5,120000,paid
+1145,Chilonzor,C1,evening,Latte,2,50000,paid
+1146,Yunusobod,Y1,morning,Cappuccino,3,72000,paid
+1147,Chilonzor,C1,morning,Cappuccino,3,72000,paid
+1148,Chilonzor,C2,morning,Latte,2,50000,refunded
+1149,Sergeli,S1,morning,Green Tea,4,40000,paid
+1150,Chilonzor,C1,evening,Latte,2,50000,paid

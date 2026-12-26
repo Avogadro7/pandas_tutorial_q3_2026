@@ -20,6 +20,11 @@ brisk and problem-focused.
 cinema dataset (`data/cinema_bookings.csv`). It covers inspection, cleaning
 text, missing values and duplicates, so use it any time after Lesson 2, Unit 2.
 
+**In-class activity for Lesson 3:** `lesson3_activity_*` is a 20–25 minute pair
+activity on a clean coffee shop dataset (`data/coffee_shop_orders.csv`).
+Students use `.iloc`, `.loc` and `groupby` to find a broken till, and fix three
+deliberate bugs on the way. Use it after Lesson 3, Unit 6.
+
 ### The unit format (lessons 2–4)
 
 Each lesson is a series of small **units**, and each unit teaches **one**
@@ -86,6 +91,7 @@ pandas_tutorial_q3_2026/
 ├── data/
 │   ├── messy_sales.csv            # generated dataset (~420 rows), session 1
 │   ├── food_delivery_orders.csv   # generated dataset (300 rows), session 1 practice
+│   ├── coffee_shop_orders.csv     # generated dataset (150 rows), lesson 3 activity
 │   └── cleaned_orders.csv         # session 1's output (252 rows), session 2
 ├── notebooks/
 │   ├── session1_participant.ipynb # hand this out — exercises are blank
@@ -96,6 +102,7 @@ pandas_tutorial_q3_2026/
 │   ├── session2_instructor.ipynb
 │   ├── lesson2_duplicates_types_columns_{participant,instructor}.ipynb
 │   ├── lesson3_loc_iloc_groupby_{participant,instructor}.ipynb
+│   ├── lesson3_activity_{participant,instructor}.ipynb
 │   ├── lesson4_agg_transform_{participant,instructor}.ipynb
 │   └── quick_practice_15min_{participant,instructor}.ipynb
 ├── generate_dataset.py            # regenerates data/messy_sales.csv (seeded)
@@ -106,6 +113,8 @@ pandas_tutorial_q3_2026/
 ├── build_session2.py              # regenerates the session 2 notebooks
 ├── build_lesson2.py               # regenerates the lesson 2 notebooks
 ├── build_lesson3.py               # regenerates the lesson 3 notebooks
+├── generate_activity_dataset.py   # regenerates data/coffee_shop_orders.csv (seeded)
+├── build_lesson3_activity.py      # regenerates the lesson 3 activity notebooks
 ├── build_lesson4.py               # regenerates the lesson 4 notebooks
 ├── nb_helpers.py                  # shared notebook-building helpers (incl. unit())
 ├── requirements.txt               # pip dependencies
@@ -181,6 +190,9 @@ python build_quick_practice.py             # rewrites the 15-minute practice
 python build_lesson2.py    # rewrites the lesson 2 notebooks
 python build_lesson3.py    # rewrites the lesson 3 notebooks
 python build_lesson4.py    # rewrites the lesson 4 notebooks
+
+python generate_activity_dataset.py  # rewrites data/coffee_shop_orders.csv
+python build_lesson3_activity.py     # rewrites the lesson 3 activity
 ```
 
 Run them in that order — each step consumes the previous step's output.
