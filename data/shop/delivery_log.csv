@@ -1,0 +1,8 @@
+order_id,courier,result
+101,Bek,delivered
+102,Sardor,delivered
+104,Bek,nobody home
+105,Olim,delivered
+107,Sardor,nobody home
+104,Bek,delivered
+107,Sardor,delivered

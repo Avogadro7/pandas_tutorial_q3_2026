@@ -1,0 +1,5 @@
+order_id,customer_id,product_id,Total
+301,C6,P5,300000
+302,C3,P2,250000
+303,C7,P3,30000
+304,C4,P6,120000

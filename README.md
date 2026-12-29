@@ -15,6 +15,8 @@ brisk and problem-focused.
 | 2 | `lesson2_duplicates_types_columns_*` | duplicates, text → numbers/dates, `\|` and `~`, new columns |
 | 3 | `lesson3_loc_iloc_groupby_*` | the index, `.loc`, `.iloc`, first `groupby` |
 | 4 | `lesson4_agg_transform_*` | grouping by several columns, `.agg()`, `.transform()` |
+| 5 | `agg_transform_practice_20min_*`, then `lesson5_joins_append_*` Part A | practice; inner, left, right and outer joins |
+| 6 | `lesson5_joins_append_*` Part B | cross joins, repeated keys, appending with `concat` |
 
 **Short on time?** `quick_practice_15min_*` is a five-task practice on a small
 cinema dataset (`data/cinema_bookings.csv`). It covers inspection, cleaning
@@ -25,7 +27,15 @@ activity on a clean coffee shop dataset (`data/coffee_shop_orders.csv`).
 Students use `.iloc`, `.loc` and `groupby` to find a broken till, and fix three
 deliberate bugs on the way. Use it after Lesson 3, Unit 6.
 
-### The unit format (lessons 2–4)
+**Practice for Lesson 4:** `agg_transform_practice_20min_*` has five tasks on a
+clean taxi dataset (`data/taxi_rides.csv`). Students find rides that are strange
+for their own car class. Use it to open the joins class.
+
+**Joins and append:** Lesson 5 uses tiny tables (`data/shop/`), so students can
+check every result by eye. The same order without a customer and the same two
+customers without an order appear in all four main joins.
+
+### The unit format (lessons 2–5)
 
 Each lesson is a series of small **units**, and each unit teaches **one**
 idea. It opens with **What goes wrong?**, a deliberate mistake that gives a real
@@ -92,6 +102,8 @@ pandas_tutorial_q3_2026/
 │   ├── messy_sales.csv            # generated dataset (~420 rows), session 1
 │   ├── food_delivery_orders.csv   # generated dataset (300 rows), session 1 practice
 │   ├── coffee_shop_orders.csv     # generated dataset (150 rows), lesson 3 activity
+│   ├── taxi_rides.csv             # generated dataset (120 rows), agg/transform practice
+│   ├── shop/                      # 13 tiny tables, lesson 5
 │   └── cleaned_orders.csv         # session 1's output (252 rows), session 2
 ├── notebooks/
 │   ├── session1_participant.ipynb # hand this out — exercises are blank
@@ -104,6 +116,8 @@ pandas_tutorial_q3_2026/
 │   ├── lesson3_loc_iloc_groupby_{participant,instructor}.ipynb
 │   ├── lesson3_activity_{participant,instructor}.ipynb
 │   ├── lesson4_agg_transform_{participant,instructor}.ipynb
+│   ├── agg_transform_practice_20min_{participant,instructor}.ipynb
+│   ├── lesson5_joins_append_{participant,instructor}.ipynb
 │   └── quick_practice_15min_{participant,instructor}.ipynb
 ├── generate_dataset.py            # regenerates data/messy_sales.csv (seeded)
 ├── generate_practice_dataset.py   # regenerates data/food_delivery_orders.csv (seeded)
@@ -116,6 +130,10 @@ pandas_tutorial_q3_2026/
 ├── generate_activity_dataset.py   # regenerates data/coffee_shop_orders.csv (seeded)
 ├── build_lesson3_activity.py      # regenerates the lesson 3 activity notebooks
 ├── build_lesson4.py               # regenerates the lesson 4 notebooks
+├── generate_taxi_dataset.py       # regenerates data/taxi_rides.csv (seeded)
+├── build_agg_transform_practice.py # regenerates the agg/transform practice
+├── make_shop_dataset.py           # rewrites data/shop/*.csv
+├── build_lesson5.py               # regenerates the lesson 5 notebooks
 ├── nb_helpers.py                  # shared notebook-building helpers (incl. unit())
 ├── requirements.txt               # pip dependencies
 ├── environment.yml                # conda dependencies
@@ -193,6 +211,11 @@ python build_lesson4.py    # rewrites the lesson 4 notebooks
 
 python generate_activity_dataset.py  # rewrites data/coffee_shop_orders.csv
 python build_lesson3_activity.py     # rewrites the lesson 3 activity
+
+python generate_taxi_dataset.py         # rewrites data/taxi_rides.csv
+python build_agg_transform_practice.py  # rewrites the 20-minute practice
+python make_shop_dataset.py             # rewrites data/shop/*.csv
+python build_lesson5.py                 # rewrites the lesson 5 notebooks
 ```
 
 Run them in that order — each step consumes the previous step's output.
